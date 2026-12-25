@@ -12,6 +12,8 @@
 <p align="center">
   <a href="setup-guide-v2.md"><strong>Set up your first agent</strong></a>
   &nbsp;•&nbsp;
+  <a href="https://jdlee77.github.io/copilot-agent-templates/">Phone checklist</a>
+  &nbsp;•&nbsp;
   <a href="inbox-recovery-guide-v1.md#the-first-hour">Buried in email?</a>
   &nbsp;•&nbsp;
   <a href="#choose-an-agent">See all six agents</a>
@@ -25,6 +27,8 @@ Copy the text, add your own details, and use them at work. No coding needed. **T
 
 1. **Check that you have a Microsoft 365 Copilot license.** Agents need it to read your email and Teams messages. Ask IT if you are not sure.
 2. **Open the [setup guide](setup-guide-v2.md) and follow it from the top.** It shows you how to download the files, what to type and where to click, until your first agent works.
+
+**Prefer a checklist?** Open the [phone checklist](https://jdlee77.github.io/copilot-agent-templates/) on your phone, and tick off each step while you work on your PC.
 
 You can ignore everything else on this page, including the buttons and menus at the top.
 
@@ -75,7 +79,8 @@ copilot-agent-templates/
 ├── My-Information/              Files you fill in, on your own PC
 ├── Agents/                      Text you copy into Copilot, one folder per agent
 ├── Agent-Template/              A blank starting point for a new agent
-├── images/                      The picture at the top of this page
+├── docs/                        The phone checklist website
+├── images/                      Pictures used on these pages
 ├── CONTRIBUTING.md              For people who change this project
 └── LICENSE                      Permission to use and share these files
 ```

@@ -1,10 +1,16 @@
 # Setup Guide
 
-Version: v2 (2026-12-24)
+Version: v2 (2026-12-25)
 
 A step-by-step manual for setting up these agents in Microsoft 365 Copilot. You do not need to write code, use GitHub, or know anything about building agents.
 
 **Start with one agent.** Part 1 takes you from download to a working Inbox Assistant. The other agents reuse most of that work.
+
+## Follow along on your phone
+
+Prefer a checklist? Point your phone's camera at this code, or open the [phone checklist](https://jdlee77.github.io/copilot-agent-templates/). It has the same steps, and you can tick them off on your phone while you work on your PC.
+
+<img src="images/phone-checklist-qr.png" alt="QR code that opens the phone checklist" width="180">
 
 ## Contents
 

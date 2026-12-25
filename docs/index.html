@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Setup checklist · Copilot Agent Templates</title>
+<meta name="description" content="Follow along on your phone while you set up a Microsoft 365 Copilot agent on your PC.">
+<meta property="og:title" content="Copilot agent setup checklist">
+<meta property="og:description" content="Follow along on your phone while you work on your PC.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://jdlee77.github.io/copilot-agent-templates/">
+<meta property="og:image" content="https://jdlee77.github.io/copilot-agent-templates/social-preview.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#12232B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2312232B'/%3E%3Cpath d='M8 17l6 6 11-13' fill='none' stroke='%235CC8B4' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <h1>Set up your first Copilot agent</h1>
+  <p>Follow along here on your phone while you work on your PC. Tick each box as you go.</p>
+</header>
+<div class="bar" id="bar">
+  <div class="barrow"><strong id="now">Setup checklist</strong><label class="awake" id="awakewrap" hidden><input type="checkbox" id="awake" role="switch"> Keep screen on</label></div>
+  <div class="track" role="progressbar" aria-label="Setup progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="track"><span id="fill"></span></div>
+</div>
+<main>
+  <p class="saved" id="saved">Your ticks are saved on this device only. Nothing you do here is sent anywhere.</p>
+  <details class="step" id="ready" open>
+    <summary><span class="num">•</span><span class="ttl"><h2>Before you start</h2><span class="where">A quick check</span></span><span class="count" aria-hidden="true"></span></summary>
+    <div class="body">
+    <p>Make sure you have these first. If you are not sure about one, ask IT.</p>
+    <ul class="checks">
+      <li><label><input type="checkbox" id="ready-license"><span>I have a <b>Microsoft 365 Copilot license</b><small>Agents need it to read your email and Teams messages.</small></span></label></li>
+      <li><label><input type="checkbox" id="ready-new"><span>I can see <b>New agent</b> or <b>Create agent</b> in Microsoft 365 Copilot</span></label></li>
+      <li><label><input type="checkbox" id="ready-onedrive"><span>My <b>work OneDrive</b> is set up on my PC</span></label></li>
+      <li><label><input type="checkbox" id="ready-ok"><span>My organization allows Copilot to be used with work email and files</span></label></li>
+    </ul>
+    <a class="next" href="#get">Next: get the files</a>
+    </div>
+  </details>
+  <details class="step" id="get" open>
+    <summary><span class="num">1</span><span class="ttl"><h2>Get the files</h2><span class="where">On your PC: web browser, then File Explorer</span></span><span class="count" aria-hidden="true"></span></summary>
+    <div class="body">
+    <p>You don’t need a GitHub account, and there is nothing to install.</p>
+    <button type="button" class="btn share" hidden>Send the project link to my PC</button>
+    <ul class="checks">
+      <li><label><input type="checkbox" id="get-open"><span>On your PC, open the project page<small>Send yourself the link with the button above, or type the address: <span class='addr'>github.com/jdlee77/copilot-agent-templates</span></small></span></label></li>
+      <li><label><input type="checkbox" id="get-zip"><span>Select the green <b>Code</b> button, then <b>Download ZIP</b></span></label></li>
+      <li><label><input type="checkbox" id="get-extract"><span>In <b>File Explorer</b> > <b>Downloads</b>, right-click <code>copilot-agent-templates-main.zip</code>. Select <b>Extract All</b>, then <b>Extract</b>.</span></label></li>
+      <li><label><input type="checkbox" id="get-cut"><span>Right-click the folder inside, <code>copilot-agent-templates-main</code>, and select <b>Cut</b></span></label></li>
+      <li><label><input type="checkbox" id="get-paste"><span>Open your work OneDrive on the left, right-click an empty space, and select <b>Paste</b></span></label></li>
+      <li><label><input type="checkbox" id="get-ext"><span>Select <b>View</b> > <b>Show</b> > <b>File name extensions</b><small>File names now show endings such as .md.</small></span></label></li>
+      <li><label><input type="checkbox" id="get-done"><span><b>Check:</b> I can open <code>my-details-v2.md</code>, in the <code>My-Information</code> folder, in Notepad<small>Right-click it, then Open with > Notepad.</small></span></label></li>
+    </ul>
+    <details class="stuck"><summary>Stuck?</summary><dl><dt>The download is blocked</dt><dd>Ask IT, or ask the person who sent you the link to send the files another way.</dd><dt>I can’t find the folder</dt><dd>Look in Downloads for <code>copilot-agent-templates-main</code>. There may be one inside another with the same name. Use the inner one.</dd><dt>It asks me to sign in or “fork”</dt><dd>You selected a pencil icon on the website. Go back, and edit the copy on your PC.</dd></dl></details>
+    <a class="next" href="#details">Next: write down your details</a>
+    </div>
+  </details>
+  <details class="step" id="details" open>
+    <summary><span class="num">2</span><span class="ttl"><h2>Write down your details</h2><span class="where">On your PC: Notepad</span></span><span class="count" aria-hidden="true"></span></summary>
+    <div class="body">
+    <p>In <code>my-details-v2.md</code>, type an answer after each <b>My answer:</b> in section 1.</p>
+    <ul class="checks">
+      <li><label><input type="checkbox" id="details-role"><span><b>ROLE:</b> your job title and organization<small>Example: the Operations Director at Example Agency</small></span></label></li>
+      <li><label><input type="checkbox" id="details-org"><span><b>ORG:</b> your organization’s short name<small>Example: EA</small></span></label></li>
+      <li><label><input type="checkbox" id="details-domain"><span><b>EMAIL_DOMAIN:</b> the part of your work email after the @<small>Example: example.org. If most of your email comes from inside your organization, use your department’s domain if it has one.</small></span></label></li>
+      <li><label><input type="checkbox" id="details-critical"><span><b>CRITICAL_WORK:</b> the work that causes the most harm if it stops<small>Use a plural. Example: customer services</small></span></label></li>
+      <li><label><input type="checkbox" id="details-tz"><span><b>TIME_ZONE:</b> your time zone<small>Example: Eastern Time</small></span></label></li>
+      <li><label><input type="checkbox" id="details-save"><span>Press <b>Ctrl+S</b> to save</span></label></li>
+    </ul>
+    <a class="next" href="#lists">Next: fill in your lists</a>
+    </div>
+  </details>
+  <details class="step" id="lists" open>
+    <summary><span class="num">3</span><span class="ttl"><h2>Fill in your lists</h2><span class="where">On your PC: Notepad</span></span><span class="count" aria-hidden="true"></span></summary>
+    <div class="body">
+    <p>Open these files in <code>My-Information</code>. Replace the sample entries with your own. A short list is enough to start.</p>
+    <dl class="rules"><dt style="--c:var(--must)">Always</dt><dd>Must do, even if you are only copied. For one or two people.</dd><dt style="--c:var(--del)">Direct</dt><dd>Must do only if it is to you or asks you something. For most people.</dd><dt style="--c:var(--week)">Never miss</dt><dd>Always listed by name, but not automatically must do.</dd></dl>
+    <ul class="checks">
+      <li><label><input type="checkbox" id="lists-people"><span><code>Inbox-VIP-List/people-v1.md</code>: 5 to 10 people whose messages you can’t miss</span></label></li>
+      <li><label><input type="checkbox" id="lists-domains"><span><code>Inbox-VIP-List/domains-v1.md</code>: up to 3 organizations where every sender matters<small>None? Delete the samples and leave the rest.</small></span></label></li>
+      <li><label><input type="checkbox" id="lists-delegation"><span><code>Delegation/delegation-v1.md</code>: 5 to 8 topics other people handle, and topics that are always yours</span></label></li>
+      <li><label><input type="checkbox" id="lists-rules"><span>Each person and domain has one <b>rule</b> from the list above</span></label></li>
+      <li><label><input type="checkbox" id="lists-expires"><span>Each <b>Expires</b> line has a date like <code>2027-03-31</code>, or <code>None</code></span></label></li>
+      <li><label><input type="checkbox" id="lists-same"><span>I kept the headings, the words before each colon, and the check codes</span></label></li>
+      <li><label><input type="checkbox" id="lists-done"><span><b>Check:</b> in each file, I pressed <b>Ctrl+F</b>, searched for <code>sample</code>, and found nothing</span></label></li>
+      <li><label><input type="checkbox" id="lists-save"><span>All three files are saved</span></label></li>
+    </ul>
+    <a class="next" href="#instructions">Next: add your details to the instructions</a>
+    </div>
+  </details>
+  <details class="step" id="instructions" open>
+    <summary><span class="num">4</span><span class="ttl"><h2>Add your details to the instructions</h2><span class="where">On your PC: Notepad</span></span><span class="count" aria-hidden="true"></span></summary>
+    <div class="body">
+    <p>Use Replace to swap each placeholder for your answer. Type the double braces too.</p>
+    <ul class="checks">
+      <li><label><input type="checkbox" id="instructions-open"><span>Open <code>Agents</code> > <code>Inbox-Assistant</code> > <code>agent-instructions-v1.md</code></span></label></li>
+      <li><label><input type="checkbox" id="instructions-replace"><span>Press <b>Ctrl+H</b> to open Replace<small>Put the placeholder in Find what and your answer in Replace with. Then select Replace all.</small></span></label></li>
+      <li><label><input type="checkbox" id="instructions-role"><span>Replace <code>{{ROLE}}</code></span></label></li>
+      <li><label><input type="checkbox" id="instructions-org"><span>Replace <code>{{ORG}}</code></span></label></li>
+      <li><label><input type="checkbox" id="instructions-domain"><span>Replace <code>{{EMAIL_DOMAIN}}</code></span></label></li>
+      <li><label><input type="checkbox" id="instructions-critical"><span>Replace <code>{{CRITICAL_WORK}}</code></span></label></li>
+      <li><label><input type="checkbox" id="instructions-tz"><span>Replace <code>{{TIME_ZONE}}</code></span></label></li>
+      <li><label><input type="checkbox" id="instructions-save"><span>Press <b>Ctrl+S</b> to save</span></label></li>
+      <li><label><input type="checkbox" id="instructions-done"><span><b>Check:</b> I pressed <b>Ctrl+F</b>, searched for <code>{{</code>, and found nothing<small>Leave text in [single brackets] alone. The agent uses it.</small></span></label></li>
+    </ul>
+    <a class="next" href="#build">Next: build the agent</a>
+    </div>
+  </details>
+  <details class="step" id="build" open>
+    <summary><span class="num">5</span><span class="ttl"><h2>Build the agent</h2><span class="where">On your PC: Microsoft 365 Copilot</span></span><span class="count" aria-hidden="true"></span></summary>
+    <div class="body">
+    <p>Keep the Inbox Assistant page open in a second browser tab on your PC. It has the text to copy.</p>
+    <ul class="checks">
+      <li><label><input type="checkbox" id="build-page"><span>On the project page, open <b>Agents</b> > <b>Inbox-Assistant</b><small>To copy text from a gray box there, select the two small squares in its corner.</small></span></label></li>
+      <li><label><input type="checkbox" id="build-new"><span>In Microsoft 365 Copilot, select <b>New agent</b></span></label></li>
+      <li><label><input type="checkbox" id="build-skip"><span>Select <b>Skip to configure</b>, or <b>Skip</b></span></label></li>
+      <li><label><input type="checkbox" id="build-name"><span>Copy and paste the <b>Name</b></span></label></li>
+      <li><label><input type="checkbox" id="build-desc"><span>Copy and paste the <b>Description</b></span></label></li>
+      <li><label><input type="checkbox" id="build-inst"><span>Paste all of your edited instructions into <b>Instructions</b><small>In Notepad, press Ctrl+A, then Ctrl+C. In Copilot, press Ctrl+V.</small></span></label></li>
+      <li class="sub">Under Knowledge, add four sources</li>
+      <li><label><input type="checkbox" id="build-mail"><span><b>My emails</b></span></label></li>
+      <li><label><input type="checkbox" id="build-teams"><span><b>My Teams chats and meetings</b></span></label></li>
+      <li><label><input type="checkbox" id="build-vip"><span>The <code>Inbox-VIP-List</code> folder<small>Select Browse and find it in OneDrive, inside My-Information. If you can’t add a folder, open it and add the files.</small></span></label></li>
+      <li><label><input type="checkbox" id="build-del"><span>The <code>Delegation</code> folder</span></label></li>
+      <li class="sub">Then finish the settings</li>
+      <li><label><input type="checkbox" id="build-only"><span>Turn <b>Only use specified sources</b> on</span></label></li>
+      <li><label><input type="checkbox" id="build-web"><span>Turn <b>Search all websites</b> off</span></label></li>
+      <li><label><input type="checkbox" id="build-prompts"><span>Add the <b>Starter prompts</b> from <code>starter-prompts-v1.md</code></span></label></li>
+      <li><label><input type="checkbox" id="build-done"><span><b>Check:</b> all four sources appear under Knowledge<small>New files may say Preparing for a few minutes.</small></span></label></li>
+    </ul>
+    <details class="stuck"><summary>Stuck?</summary><dl><dt>New agent is missing</dt><dd>Ask IT whether you have a Microsoft 365 Copilot license and can create agents.</dd><dt>My emails or My Teams chats is missing</dt><dd>These need a Microsoft 365 Copilot license. Ask IT.</dd><dt>The instructions don’t fit</dt><dd>The limit is 8,000 characters. Shorten your answers for ROLE and CRITICAL_WORK, and paste again.</dd></dl></details>
+    <a class="next" href="#test">Next: test it</a>
+    </div>
+  </details>
+  <details class="step" id="test" open>
+    <summary><span class="num">6</span><span class="ttl"><h2>Test it</h2><span class="where">On your PC: the Try it or Preview panel</span></span><span class="count" aria-hidden="true"></span></summary>
+    <div class="body">
+    <p>The prompts are short enough to type. You can also copy them from <b>Tests</b> on the Inbox Assistant page.</p>
+    <ul class="checks">
+      <li class="sub">Test 1: Can it read your files?</li>
+      <li><label><input type="checkbox" id="test-codes"><span>Ask: <q>What are the list check codes in my people, domains and delegation files?</q></span></label></li>
+      <li><label><input type="checkbox" id="test-codesok"><span>It gave all three codes<small><b class='codes'>BLUE-HERON-27</b> <b class='codes'>RED-CEDAR-64</b> <b class='codes'>SILVER-OTTER-42</b></small></span></label></li>
+      <li class="sub">Test 2: Does it know your rules?</li>
+      <li><label><input type="checkbox" id="test-rule"><span>Ask about someone you added: <q>What VIP rule applies to [name], and when does it expire?</q></span></label></li>
+      <li class="sub">Test 3: Does it sort email correctly?</li>
+      <li><label><input type="checkbox" id="test-triage"><span>Ask: <q>Triage my inbox since 8 a.m. today. For each MUST DO item, tell me which rule or question put it there.</q></span></label></li>
+      <li><label><input type="checkbox" id="test-compare"><span>I compared the answer with this morning’s email in Outlook</span></label></li>
+      <li><label><input type="checkbox" id="test-done"><span><b>Check:</b> it found what needed me, with the right names and dates</span></label></li>
+    </ul>
+    <details class="stuck"><summary>Stuck?</summary><dl><dt>A check code is missing</dt><dd>Wait a few minutes until the file no longer says Preparing, then ask again. If it is still missing, remove the folder and add it again.</dd><dt>It still can’t read a file</dt><dd>Microsoft does not list .md as a supported file type, although it has worked. Change the ending from <code>.md</code> to <code>.txt</code>, and add the folder again.</dd><dt>The answers mention sample people</dt><dd>Delete the sample entries from your lists.</dd><dt>I see double braces in the answers</dt><dd>You missed a placeholder. Repeat step 4, and paste the instructions in again.</dd><dt>It misses some emails</dt><dd>Ask for a shorter period, such as four hours.</dd></dl></details>
+    <a class="next" href="#use">Next: create it and start using it</a>
+    </div>
+  </details>
+  <details class="step" id="use" open>
+    <summary><span class="num">7</span><span class="ttl"><h2>Create it and start using it</h2><span class="where">On your PC: Microsoft 365 Copilot</span></span><span class="count" aria-hidden="true"></span></summary>
+    <div class="body">
+    <p>Microsoft says a new agent is private to you until you share it.</p>
+    <p class="note">It reads, sorts and drafts. It does not send, move or delete anything. Read every draft before you send it.</p>
+    <ul class="checks">
+      <li><label><input type="checkbox" id="use-create"><span>Select <b>Create</b></span></label></li>
+      <li><label><input type="checkbox" id="use-try"><span>Open the agent and select the starter prompt <b>Triage my inbox</b></span></label></li>
+      <li><label><input type="checkbox" id="use-week"><span>For the first week, I will check it against Outlook each day</span></label></li>
+      <li><label><input type="checkbox" id="use-update"><span>At the end of the week, I will use <b>Suggest list updates</b> and add what I agree with to my files</span></label></li>
+    </ul>
+    <details class="stuck"><summary>Stuck?</summary><dl><dt>My instruction changes did nothing</dt><dd>Open the agent, select Edit, paste in the new instructions, then select Update.</dd><dt>Too much is in Must do</dt><dd>Change some people from Always to Direct, or use a narrower email domain.</dd></dl></details>
+    <a class="next" href="#more">Next: add another agent</a>
+    </div>
+  </details>
+
+  <section class="finish" id="finish" hidden><h2>Your first agent is ready</h2><p>Every box is ticked. Use it for a week before you add another.</p></section>
+  <section id="more" class="more">
+  <h2>Add another agent</h2>
+  <p>Add one at a time. Your lists and details are already done, so each one is quicker. Open <code>agent-instructions-v1.md</code> in the agent’s own folder.</p>
+  <details class="agent" id="inbox-recovery"><summary><span class="ttl"><h3>Inbox Recovery Assistant</h3><span class="where">For a large email backlog</span></span><span class="count" aria-hidden="true"></span></summary>
+    <div class="body"><p>On your PC, open <b>Agents</b> &gt; <b>Inbox-Recovery-Assistant</b>, on the project page and in your OneDrive folder. <a href="https://github.com/jdlee77/copilot-agent-templates/blob/main/Agents/Inbox-Recovery-Assistant/README.md">See its page</a></p>
+    <ul class="checks">
+      <li><label><input type="checkbox" id="inbox-recovery-log"><span>Write your two dates in <code>Recovery-Log/recovery-log-v1.md</code><small>Do not add this folder to the agent.</small></span></label></li>
+      <li><label><input type="checkbox" id="inbox-recovery-ph0"><span>Replace <code>{{ROLE}}</code> in the instructions</span></label></li>
+      <li><label><input type="checkbox" id="inbox-recovery-ph1"><span>Replace <code>{{CRITICAL_WORK}}</code> in the instructions</span></label></li>
+      <li><label><input type="checkbox" id="inbox-recovery-ph2"><span>Replace <code>{{TIME_ZONE}}</code> in the instructions</span></label></li>
+      <li><label><input type="checkbox" id="inbox-recovery-ph3"><span>Replace <code>{{BACKLOG_START}}</code> in the instructions</span></label></li>
+      <li><label><input type="checkbox" id="inbox-recovery-ph4"><span>Replace <code>{{RETURN_DATE}}</code> in the instructions</span></label></li>
+      <li><label><input type="checkbox" id="inbox-recovery-save"><span>Search for <code>{{</code>, find nothing, and save</span></label></li>
+      <li><label><input type="checkbox" id="inbox-recovery-new"><span>In Copilot, select <b>New agent</b>, then <b>Skip to configure</b> or <b>Skip</b></span></label></li>
+      <li><label><input type="checkbox" id="inbox-recovery-text"><span>Paste in the name, description and instructions</span></label></li>
+      <li class="sub">Under Knowledge, add</li>
+      <li><label><input type="checkbox" id="inbox-recovery-src0"><span><b>My emails</b></span></label></li>
+      <li><label><input type="checkbox" id="inbox-recovery-src1"><span><b>My Teams chats and meetings</b></span></label></li>
+      <li><label><input type="checkbox" id="inbox-recovery-src2"><span>The <code>Inbox-VIP-List</code> folder</span></label></li>
+      <li><label><input type="checkbox" id="inbox-recovery-src3"><span>The <code>Delegation</code> folder</span></label></li>
+      <li class="sub">Then finish</li>
+      <li><label><input type="checkbox" id="inbox-recovery-set"><span><b>Only use specified sources</b> on, <b>Search all websites</b> off</span></label></li>
+      <li><label><input type="checkbox" id="inbox-recovery-prompts"><span>Add the starter prompts</span></label></li>
+      <li><label><input type="checkbox" id="inbox-recovery-tests"><span>Run the tests on the agent’s page</span></label></li>
+      <li><label><input type="checkbox" id="inbox-recovery-create"><span>Select <b>Create</b></span></label></li>
+    </ul>
+    </div></details>
+  <details class="agent" id="teams-chat"><summary><span class="ttl"><h3>Teams Chat Assistant</h3><span class="where">For requests that get lost in Teams</span></span><span class="count" aria-hidden="true"></span></summary>
+    <div class="body"><p>On your PC, open <b>Agents</b> &gt; <b>Teams-Chat-Assistant</b>, on the project page and in your OneDrive folder. <a href="https://github.com/jdlee77/copilot-agent-templates/blob/main/Agents/Teams-Chat-Assistant/README.md">See its page</a></p>
+    <ul class="checks">
+      <li><label><input type="checkbox" id="teams-chat-ph0"><span>Replace <code>{{ROLE}}</code> in the instructions</span></label></li>
+      <li><label><input type="checkbox" id="teams-chat-ph1"><span>Replace <code>{{CRITICAL_WORK}}</code> in the instructions</span></label></li>
+      <li><label><input type="checkbox" id="teams-chat-ph2"><span>Replace <code>{{TIME_ZONE}}</code> in the instructions</span></label></li>
+      <li><label><input type="checkbox" id="teams-chat-save"><span>Search for <code>{{</code>, find nothing, and save</span></label></li>
+      <li><label><input type="checkbox" id="teams-chat-new"><span>In Copilot, select <b>New agent</b>, then <b>Skip to configure</b> or <b>Skip</b></span></label></li>
+      <li><label><input type="checkbox" id="teams-chat-text"><span>Paste in the name, description and instructions</span></label></li>
+      <li class="sub">Under Knowledge, add</li>
+      <li><label><input type="checkbox" id="teams-chat-src0"><span><b>My Teams chats and meetings</b></span></label></li>
+      <li><label><input type="checkbox" id="teams-chat-src1"><span>The <code>Inbox-VIP-List</code> folder</span></label></li>
+      <li><label><input type="checkbox" id="teams-chat-src2"><span>The <code>Delegation</code> folder</span></label></li>
+      <li class="sub">Then finish</li>
+      <li><label><input type="checkbox" id="teams-chat-set"><span><b>Only use specified sources</b> on, <b>Search all websites</b> off</span></label></li>
+      <li><label><input type="checkbox" id="teams-chat-prompts"><span>Add the starter prompts</span></label></li>
+      <li><label><input type="checkbox" id="teams-chat-tests"><span>Run the tests on the agent’s page</span></label></li>
+      <li><label><input type="checkbox" id="teams-chat-create"><span>Select <b>Create</b></span></label></li>
+    </ul>
+    </div></details>
+  <details class="agent" id="meeting"><summary><span class="ttl"><h3>Meeting Assistant</h3><span class="where">For preparation, summaries and follow-up</span></span><span class="count" aria-hidden="true"></span></summary>
+    <div class="body"><p>On your PC, open <b>Agents</b> &gt; <b>Meeting-Assistant</b>, on the project page and in your OneDrive folder. <a href="https://github.com/jdlee77/copilot-agent-templates/blob/main/Agents/Meeting-Assistant/README.md">See its page</a></p>
+    <ul class="checks">
+      <li><label><input type="checkbox" id="meeting-rec"><span>Add about 5 meetings to <code>Recurring-Meetings/recurring-meetings-v1.md</code></span></label></li>
+      <li><label><input type="checkbox" id="meeting-ph0"><span>Replace <code>{{ROLE}}</code> in the instructions</span></label></li>
+      <li><label><input type="checkbox" id="meeting-ph1"><span>Replace <code>{{TIME_ZONE}}</code> in the instructions</span></label></li>
+      <li><label><input type="checkbox" id="meeting-save"><span>Search for <code>{{</code>, find nothing, and save</span></label></li>
+      <li><label><input type="checkbox" id="meeting-new"><span>In Copilot, select <b>New agent</b>, then <b>Skip to configure</b> or <b>Skip</b></span></label></li>
+      <li><label><input type="checkbox" id="meeting-text"><span>Paste in the name, description and instructions</span></label></li>
+      <li class="sub">Under Knowledge, add</li>
+      <li><label><input type="checkbox" id="meeting-src0"><span><b>My emails</b></span></label></li>
+      <li><label><input type="checkbox" id="meeting-src1"><span><b>My Teams chats and meetings</b></span></label></li>
+      <li><label><input type="checkbox" id="meeting-src2"><span>Your meeting notes notebook in OneNote</span></label></li>
+      <li><label><input type="checkbox" id="meeting-src3"><span>The <code>Recurring-Meetings</code> folder</span></label></li>
+      <li><label><input type="checkbox" id="meeting-src4"><span>The <code>Inbox-VIP-List</code> folder</span></label></li>
+      <li><label><input type="checkbox" id="meeting-src5"><span>The <code>Delegation</code> folder</span></label></li>
+      <li class="sub">Then finish</li>
+      <li><label><input type="checkbox" id="meeting-set"><span><b>Only use specified sources</b> on, <b>Search all websites</b> off</span></label></li>
+      <li><label><input type="checkbox" id="meeting-prompts"><span>Add the starter prompts</span></label></li>
+      <li><label><input type="checkbox" id="meeting-tests"><span>Run the tests on the agent’s page</span></label></li>
+      <li><label><input type="checkbox" id="meeting-create"><span>Select <b>Create</b></span></label></li>
+    </ul>
+    </div></details>
+  <details class="agent" id="onenote"><summary><span class="ttl"><h3>OneNote Assistant</h3><span class="where">For finding things in your notes</span></span><span class="count" aria-hidden="true"></span></summary>
+    <div class="body"><p>On your PC, open <b>Agents</b> &gt; <b>OneNote-Assistant</b>, on the project page and in your OneDrive folder. <a href="https://github.com/jdlee77/copilot-agent-templates/blob/main/Agents/OneNote-Assistant/README.md">See its page</a></p>
+    <ul class="checks">
+      <li><label><input type="checkbox" id="onenote-ph0"><span>Replace <code>{{ROLE}}</code> in the instructions</span></label></li>
+      <li><label><input type="checkbox" id="onenote-ph1"><span>Replace <code>{{TIME_ZONE}}</code> in the instructions</span></label></li>
+      <li><label><input type="checkbox" id="onenote-save"><span>Search for <code>{{</code>, find nothing, and save</span></label></li>
+      <li><label><input type="checkbox" id="onenote-new"><span>In Copilot, select <b>New agent</b>, then <b>Skip to configure</b> or <b>Skip</b></span></label></li>
+      <li><label><input type="checkbox" id="onenote-text"><span>Paste in the name, description and instructions</span></label></li>
+      <li class="sub">Under Knowledge, add</li>
+      <li><label><input type="checkbox" id="onenote-src0"><span>One to three OneNote notebooks</span></label></li>
+      <li><label><input type="checkbox" id="onenote-src1"><span>Folders of your own <code>.md</code> notes, if you have any</span></label></li>
+      <li><label><input type="checkbox" id="onenote-src2"><span>The <code>Note-Formats</code> folder</span></label></li>
+      <li><label><input type="checkbox" id="onenote-src3"><span>The <code>Delegation</code> folder</span></label></li>
+      <li class="sub">Then finish</li>
+      <li><label><input type="checkbox" id="onenote-set"><span><b>Only use specified sources</b> on, <b>Search all websites</b> off</span></label></li>
+      <li><label><input type="checkbox" id="onenote-prompts"><span>Add the starter prompts</span></label></li>
+      <li><label><input type="checkbox" id="onenote-tests"><span>Run the tests on the agent’s page</span></label></li>
+      <li><label><input type="checkbox" id="onenote-create"><span>Select <b>Create</b></span></label></li>
+    </ul>
+    </div></details>
+  <details class="agent" id="planner"><summary><span class="ttl"><h3>Planner Assistant</h3><span class="where">For deciding what to work on</span></span><span class="count" aria-hidden="true"></span></summary>
+    <div class="body"><p>On your PC, open <b>Agents</b> &gt; <b>Planner-Assistant</b>, on the project page and in your OneDrive folder. <a href="https://github.com/jdlee77/copilot-agent-templates/blob/main/Agents/Planner-Assistant/README.md">See its page</a></p>
+    <ul class="checks">
+      <li><label><input type="checkbox" id="planner-plans"><span>Add your name and 1 to 3 plans to <code>Plans/plans-v1.md</code></span></label></li>
+      <li><label><input type="checkbox" id="planner-export"><span>Export each plan to Excel, into a OneDrive folder named <code>Planner-Exports</code><small>The steps are on the agent’s page.</small></span></label></li>
+      <li><label><input type="checkbox" id="planner-ph0"><span>Replace <code>{{ROLE}}</code> in the instructions</span></label></li>
+      <li><label><input type="checkbox" id="planner-ph1"><span>Replace <code>{{CRITICAL_WORK}}</code> in the instructions</span></label></li>
+      <li><label><input type="checkbox" id="planner-ph2"><span>Replace <code>{{TIME_ZONE}}</code> in the instructions</span></label></li>
+      <li><label><input type="checkbox" id="planner-save"><span>Search for <code>{{</code>, find nothing, and save</span></label></li>
+      <li><label><input type="checkbox" id="planner-new"><span>In Copilot, select <b>New agent</b>, then <b>Skip to configure</b> or <b>Skip</b></span></label></li>
+      <li><label><input type="checkbox" id="planner-text"><span>Paste in the name, description and instructions</span></label></li>
+      <li class="sub">Under Knowledge, add</li>
+      <li><label><input type="checkbox" id="planner-src0"><span><b>My emails</b></span></label></li>
+      <li><label><input type="checkbox" id="planner-src1"><span><b>My Teams chats and meetings</b></span></label></li>
+      <li><label><input type="checkbox" id="planner-src2"><span>The <code>Planner-Exports</code> folder</span></label></li>
+      <li><label><input type="checkbox" id="planner-src3"><span>The <code>Plans</code> folder</span></label></li>
+      <li><label><input type="checkbox" id="planner-src4"><span>The <code>Delegation</code> folder</span></label></li>
+      <li class="sub">Then finish</li>
+      <li><label><input type="checkbox" id="planner-set"><span><b>Only use specified sources</b> on, <b>Search all websites</b> off</span></label></li>
+      <li><label><input type="checkbox" id="planner-prompts"><span>Add the starter prompts</span></label></li>
+      <li><label><input type="checkbox" id="planner-tests"><span>Run the tests on the agent’s page</span></label></li>
+      <li><label><input type="checkbox" id="planner-create"><span>Select <b>Create</b></span></label></li>
+    </ul>
+    </div></details>
+  </section>
+</main>
+<footer>
+  <p><b>Keep it private.</b> Fill in the files on your PC only. Never upload them to GitHub, because this project is public.</p>
+  <p><a href="https://github.com/jdlee77/copilot-agent-templates/blob/main/setup-guide-v2.md">Full setup guide</a> <a href="https://github.com/jdlee77/copilot-agent-templates/blob/main/inbox-recovery-guide-v1.md#the-first-hour">Buried in email? The first hour</a> <a href="https://github.com/jdlee77/copilot-agent-templates">Project page</a></p>
+  <p>These are early versions, so test each agent before you rely on it. Buttons in Copilot may look a little different.</p>
+  <button type="button" class="btn quiet" id="reset" hidden>Clear all ticks</button>
+  <p class="credit">By <a href="https://jdlee77.github.io">Jon Lee</a>, under the <a href="https://github.com/jdlee77/copilot-agent-templates/blob/main/LICENSE">MIT License</a>. Not affiliated with Microsoft.</p>
+</footer>
+<script src="checklist.js"></script>
+</body>
+</html>
