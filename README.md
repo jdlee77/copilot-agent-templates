@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Turn a buried inbox into a short list of what needs you.</strong><br>
-  Six ready-made assistants for Microsoft 365 Copilot that help with email, chats, meetings, notes and tasks.
+  Six ready-made Microsoft 365 Copilot assistants for email, chats, meetings, notes and tasks.
 </p>
 
 <p align="center">
