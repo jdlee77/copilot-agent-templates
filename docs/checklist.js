@@ -95,6 +95,18 @@
     });
   }
 
+  const theme = $('theme');
+  $('themewrap').hidden = false;
+  theme.value = document.documentElement.dataset.theme || '';
+  theme.addEventListener('change', () => {
+    if (theme.value) document.documentElement.dataset.theme = theme.value;
+    else delete document.documentElement.dataset.theme;
+    try {
+      if (theme.value) localStorage.setItem('copilot-setup-theme', theme.value);
+      else localStorage.removeItem('copilot-setup-theme');
+    } catch { /* The theme still changes for this visit. */ }
+  });
+
   const reset = $('reset');
   reset.hidden = false;
   reset.addEventListener('click', () => {

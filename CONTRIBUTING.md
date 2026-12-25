@@ -32,7 +32,7 @@ The README shows `images/header.png`. To change it, edit `images/header.svg`, th
 
 ## Phone checklist
 
-The `docs` folder is the phone checklist website, published with GitHub Pages. It repeats the steps in the setup guide in a shorter form, so **when you change one, change the other**. Keep each checkbox's `id` the same when you edit its text, or people lose their saved tick. The page must not load anything from other sites or collect any information.
+The `docs` folder is the phone checklist website, published with GitHub Pages. It repeats the steps in the setup guide in a shorter form, so **when you change one, change the other**. Keep each checkbox's `id` the same when you edit its text, or people lose their saved tick. The setup guide has two QR codes, one for each theme, that end in `?theme=dark` or `?theme=light`. The page must not load anything from other sites or collect any information.
 
 ## Versions
 

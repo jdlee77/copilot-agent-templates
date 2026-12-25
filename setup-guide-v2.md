@@ -10,7 +10,14 @@ A step-by-step manual for setting up these agents in Microsoft 365 Copilot. You 
 
 Prefer a checklist? Point your phone's camera at this code, or open the [phone checklist](https://jdlee77.github.io/copilot-agent-templates/). It has the same steps, and you can tick them off on your phone while you work on your PC.
 
-<img src="images/phone-checklist-qr.png" alt="QR code that opens the phone checklist" width="180">
+<a href="https://jdlee77.github.io/copilot-agent-templates/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/phone-checklist-qr-dark.png">
+    <img src="images/phone-checklist-qr-light.png" alt="QR code that opens the phone checklist" width="200">
+  </picture>
+</a>
+
+The checklist opens in dark or light mode to match this page. You can change it with the **Theme** menu at the top of the checklist.
 
 ## Contents
 

@@ -11,12 +11,27 @@
 <meta property="og:image" content="https://jdlee77.github.io/copilot-agent-templates/social-preview.png"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#12232B">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2312232B'/%3E%3Cpath d='M8 17l6 6 11-13' fill='none' stroke='%235CC8B4' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<script>
+// Use the theme from the QR code (?theme=dark or light), or the one chosen before, before the page appears.
+(() => {
+  const root = document.documentElement, valid = ['dark', 'light'];
+  const asked = new URLSearchParams(location.search).get('theme');
+  let theme = valid.includes(asked) ? asked : null;
+  try {
+    if (theme) localStorage.setItem('copilot-setup-theme', theme);
+    else theme = localStorage.getItem('copilot-setup-theme');
+  } catch {}
+  if (valid.includes(theme)) root.dataset.theme = theme;
+  if (asked !== null) history.replaceState(null, '', location.pathname + location.hash);
+})();
+</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="hero">
   <h1>Set up your first Copilot agent</h1>
   <p>Follow along here on your phone while you work on your PC. Tick each box as you go.</p>
+  <div><label class="theme" id="themewrap" hidden>Theme <select id="theme"><option value="">Match this device</option><option value="dark">Dark</option><option value="light">Light</option></select></label></div>
 </header>
 <div class="bar" id="bar">
   <div class="barrow"><strong id="now">Setup checklist</strong><label class="awake" id="awakewrap" hidden><input type="checkbox" id="awake" role="switch"> Keep screen on</label></div>
