@@ -15,6 +15,8 @@ These replace the placeholders in each agent's instructions.
 | `{{EMAIL_DOMAIN}}` | The part of your work email after the @ | example.org | |
 | `{{CRITICAL_WORK}}` | The work that causes the most harm if it stops, as a plural noun | customer services | |
 | `{{TIME_ZONE}}` | Your time zone | Eastern Time | |
+| `{{BACKLOG_START}}` | Inbox Recovery Assistant only: the first day you stopped keeping up with email | September 8, 2026 | |
+| `{{RETURN_DATE}}` | Inbox Recovery Assistant only: the day you start handling new email again | January 4, 2027 | |
 
 Email from `{{EMAIL_DOMAIN}}` with you on the To line always goes to MUST DO. If that is most of your email, use a narrower domain, or remove that rule from Inbox Assistant's instructions.
 
@@ -43,6 +45,7 @@ Tick each file when your real entries are in and the samples are gone.
 | Agent | Created on | Instructions version | Tests passed |
 |---|---|---|---|
 | Inbox Assistant | | | |
+| Inbox Recovery Assistant (only for a backlog) | | | |
 | Teams Chat Assistant | | | |
 | Meeting Assistant | | | |
 | OneNote Assistant | | | |

@@ -57,6 +57,7 @@ For each agent you want, open `Agents/[agent name]/agent-instructions-v1.md` in 
 | Agent | Placeholders to replace |
 |---|---|
 | Inbox Assistant | `{{ROLE}}` `{{ORG}}` `{{EMAIL_DOMAIN}}` `{{CRITICAL_WORK}}` `{{TIME_ZONE}}` |
+| Inbox Recovery Assistant | `{{ROLE}}` `{{CRITICAL_WORK}}` `{{TIME_ZONE}}` `{{BACKLOG_START}}` `{{RETURN_DATE}}` |
 | Teams Chat Assistant | `{{ROLE}}` `{{CRITICAL_WORK}}` `{{TIME_ZONE}}` |
 | Planner Assistant | `{{ROLE}}` `{{CRITICAL_WORK}}` `{{TIME_ZONE}}` |
 | Meeting Assistant | `{{ROLE}}` `{{TIME_ZONE}}` |
@@ -66,7 +67,7 @@ Then search for `{{`. If nothing is found, you are done. Leave text in `[single 
 
 ## Step 5: Create the agents
 
-Start with Inbox Assistant, and test it before you add another. For each agent:
+Start with Inbox Assistant, and test it before you add another. Add Inbox Recovery Assistant only if you have a large backlog, and use it with the [recovery guide](inbox-recovery-guide-v1.md). For each agent:
 
 1. In Microsoft 365 Copilot, select **New agent**, then **Skip** to set it up yourself.
 2. Copy the name and description from the agent's `README.md`.
@@ -78,12 +79,13 @@ Start with Inbox Assistant, and test it before you add another. For each agent:
 | Agent | Folders from `My-Information` | Other sources |
 |---|---|---|
 | [Inbox Assistant](Agents/Inbox-Assistant/README.md) | `Inbox-VIP-List`, `Delegation` | My emails, My Teams chats and meetings |
+| [Inbox Recovery Assistant](Agents/Inbox-Recovery-Assistant/README.md) | `Inbox-VIP-List`, `Delegation` | My emails, My Teams chats and meetings |
 | [Teams Chat Assistant](Agents/Teams-Chat-Assistant/README.md) | `Inbox-VIP-List`, `Delegation` | My Teams chats and meetings |
 | [Meeting Assistant](Agents/Meeting-Assistant/README.md) | `Recurring-Meetings`, `Inbox-VIP-List`, `Delegation` | My emails, My Teams chats and meetings, a OneNote notebook |
 | [OneNote Assistant](Agents/OneNote-Assistant/README.md) | `Note-Formats`, `Delegation` | OneNote notebooks, folders of `.md` notes |
 | [Planner Assistant](Agents/Planner-Assistant/README.md) | `Plans`, `Delegation` | My emails, My Teams chats and meetings, a folder of Planner exports |
 
-Agents share the same folders, so do not make copies. Do not attach the whole `My-Information` folder.
+Agents share the same folders, so do not make copies. Do not attach the whole `My-Information` folder, or the `Recovery-Log` folder.
 
 ## Step 6: Check that the agent can read your files
 
