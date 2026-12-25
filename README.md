@@ -1,8 +1,23 @@
-# Copilot Agent Templates
+<p align="center">
+  <img src="images/header.png" alt="A messy pile of emails, chats, meetings, notes and tasks being sorted into four lists: Must do, Delegate, This week and FYI" width="100%">
+</p>
 
-Six ready-made assistants for Microsoft 365 Copilot that help you keep up with email, chats, meetings, notes and tasks. Copy the text, add your own details, and use them at work. No coding needed.
+<h1 align="center">Copilot Agent Templates</h1>
 
-**They read, sort and draft. They do not send, move or delete anything.** You make the decisions.
+<p align="center">
+  <strong>Turn a buried inbox into a short list of what needs you.</strong><br>
+  Six ready-made assistants for Microsoft 365 Copilot that help with email, chats, meetings, notes and tasks.
+</p>
+
+<p align="center">
+  <a href="setup-guide-v2.md"><strong>Set up your first agent</strong></a>
+  &nbsp;•&nbsp;
+  <a href="inbox-recovery-guide-v1.md#the-first-hour">Buried in email?</a>
+  &nbsp;•&nbsp;
+  <a href="#choose-an-agent">See all six agents</a>
+</p>
+
+Copy the text, add your own details, and use them at work. No coding needed. **They read, sort and draft. They do not send, move or delete anything.** You make the decisions.
 
 ## Start here
 
@@ -60,6 +75,7 @@ copilot-agent-templates/
 ├── My-Information/              Files you fill in, on your own PC
 ├── Agents/                      Text you copy into Copilot, one folder per agent
 ├── Agent-Template/              A blank starting point for a new agent
+├── images/                      The picture at the top of this page
 ├── CONTRIBUTING.md              For people who change this project
 └── LICENSE                      Permission to use and share these files
 ```

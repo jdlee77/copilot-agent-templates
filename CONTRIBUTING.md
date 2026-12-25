@@ -26,6 +26,10 @@ This project is public. Use only blank templates, placeholders and made-up entri
 
 All agents read the same delegation file. Inbox, Inbox Recovery, Teams Chat and Meeting Assistants also read the same VIP files. Each file is kept once, in `My-Information`. If you change the format of one, check every agent that reads it.
 
+## Header picture
+
+The README shows `images/header.png`. To change it, edit `images/header.svg`, then export it as a PNG at 2560 by 920 pixels.
+
 ## Versions
 
 - File names carry a whole version number, such as `people-v1.md`, matching the Version line inside. `README.md` and `CONTRIBUTING.md` have none.
