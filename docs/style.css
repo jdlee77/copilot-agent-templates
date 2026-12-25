@@ -13,6 +13,10 @@ code{font:.88em/1.4 ui-monospace,Consolas,Menlo,monospace;background:var(--code)
 .hero>*,main,footer,.bar>*{max-width:680px;margin-inline:auto}
 .hero h1{font-size:clamp(30px,8.4vw,44px);line-height:1.08;letter-spacing:-.025em;font-weight:800;text-wrap:balance}
 .hero p{margin-top:12px;color:#C3D0D7;font-size:18px}
+.hero nav{display:flex;gap:6px;margin-bottom:24px;overflow-x:auto}
+.hero nav a{flex:1 1 auto;display:grid;place-items:center;text-align:center;min-height:44px;padding:0 8px;border-radius:8px;color:#C3D0D7;text-decoration:none;font-size:15px;font-weight:600;border:1px solid #2A424D}
+.hero nav a[aria-current]{background:#FBF6EC;color:#12232B;border-color:#FBF6EC}
+.finish a{color:#5CC8B4}
 .theme{display:inline-flex;align-items:center;gap:10px;margin-top:18px;color:#C3D0D7;font-size:15px}
 .theme select{font:inherit;font-weight:600;color:#FBF6EC;background:#223B46;border:1px solid #51646D;border-radius:8px;min-height:44px;padding:0 10px}
 .bar{position:sticky;top:0;z-index:2;background:var(--night);color:#FBF6EC;padding:10px 20px 14px}
@@ -71,4 +75,4 @@ footer p{margin-top:14px}
 footer p:nth-of-type(2) a{display:block;padding:10px 0}
 :focus-visible{outline:3px solid var(--del);outline-offset:3px;border-radius:6px}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-@media print{.bar,.btn,.next{display:none}}
+@media print{.bar,.btn,.next,.hero nav{display:none}}

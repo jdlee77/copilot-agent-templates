@@ -1,6 +1,6 @@
 # Inbox Filter Assistant
 
-Status: Draft
+Status: Draft (not fully tested yet)
 
 Helps you set up Outlook rules that keep newsletters, promotions and automated notices out of your inbox. Then it gives you a short list of what was useful in them, ranked for your work.
 
@@ -9,6 +9,8 @@ Helps you set up Outlook rules that keep newsletters, promotions and automated n
 ## Set it up
 
 New to this? Follow [Part 1 of the setup guide](../../setup-guide-v2.md#part-1-set-up-your-first-agent) first.
+
+**On your phone:** tick off these steps on the [setup checklist](https://jdlee77.github.io/copilot-agent-templates/#inbox-filter) while you work on your PC. Then use the [newsletter checklist](https://jdlee77.github.io/copilot-agent-templates/filter.html) to set up your rules.
 
 1. **Fill in** `Inbox-Filter/interests-v1.md`. The same VIP files as Inbox Assistant are used too. These are in [My-Information](../../My-Information). In `Inbox-Filter/filtered-senders-v1.md`, delete the samples. You add senders to it as you create rules.
 2. **Replace the placeholders** in [agent-instructions-v1.md](agent-instructions-v1.md): `{{ROLE}}` `{{TIME_ZONE}}` `{{CRITICAL_WORK}}`
@@ -46,6 +48,10 @@ Helps me keep newsletters, promotions and automated notices out of my inbox. Sug
 
 Attach the same `Inbox-VIP-List` folder the other agents use. Do not make a copy.
 
+## Keeping it current
+
+The agent is not set up to learn or to edit its files. Use **Tune my ranking** when a score looks wrong, and **Review my senders** each month. Paste the changes you approve into the files in OneDrive.
+
 ## Known limits
 
 - The agent cannot create rules. You do that in Outlook, by hand or with Copilot in Outlook.
@@ -55,7 +61,7 @@ Attach the same `Inbox-VIP-List` folder the other agents use. Do not make a copy
 
 ## Tests
 
-Run these in the **Try it** or **Preview** panel before you create the agent, and after any change. If one fails, see [Troubleshooting](../../setup-guide-v2.md#troubleshooting).
+Run these in the **Try it** or **Preview** panel before you create the agent, and after any change. If one fails, see [Troubleshooting](../../setup-guide-v2.md#troubleshooting). Still failing? [Report a bug](https://github.com/jdlee77/copilot-agent-templates/issues/new?template=bug-report.yml), without names or email text.
 
 | Ask | Expect |
 |---|---|

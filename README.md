@@ -12,7 +12,7 @@
 <p align="center">
   <a href="setup-guide-v2.md"><strong>Set up your first agent</strong></a>
   &nbsp;•&nbsp;
-  <a href="https://jdlee77.github.io/copilot-agent-templates/">Phone checklist</a>
+  <a href="https://jdlee77.github.io/copilot-agent-templates/">Phone checklists</a>
   &nbsp;•&nbsp;
   <a href="inbox-recovery-guide-v1.md#the-first-hour">Buried in email?</a>
   &nbsp;•&nbsp;
@@ -21,20 +21,23 @@
 
 Copy the text, add your own details, and use them at work. No coding needed. **They read, sort and draft. They do not send, move or delete anything.** You make the decisions.
 
+> **Please note:** some of these agents have not been fully tested. Check their answers, and [report any bugs you find](#found-a-bug).
+
 ## Start here
 
-**Never used GitHub? That's fine.** This is only a website that holds the files. You don't need an account, and there is nothing to install.
+**Never used GitHub? That's fine.** This is only a website that holds the files. You don't need an account, and there is nothing to install. You can ignore the buttons and menus at the top.
 
-1. **Check that you have a Microsoft 365 Copilot license.** Agents need it to read your email and Teams messages. Ask IT if you are not sure.
-2. **Open the [setup guide](setup-guide-v2.md) and follow it from the top.** It shows you how to download the files, what to type and where to click, until your first agent works.
+**First, check that you have a Microsoft 365 Copilot license.** Agents need it to read your email and Teams messages. Ask IT if you are not sure.
 
-**Too many newsletters?** The [inbox filter guide](inbox-filter-guide-v1.md) moves them out of your inbox, and gives you a short ranked list of what was useful.
+Then choose what you want to do. Each guide has a matching checklist for your phone, so you can tick off steps while you work on your PC.
 
-**Prefer a checklist?** Open the [phone checklist](https://jdlee77.github.io/copilot-agent-templates/) on your phone, and tick off each step while you work on your PC.
+| I want to | Read on your PC | Tick off on your phone |
+|---|---|---|
+| **Set up my first agent** (start here) | [Setup guide](setup-guide-v2.md) | [Setup checklist](https://jdlee77.github.io/copilot-agent-templates/) |
+| **Dig out of a buried inbox** | [Recovery guide](inbox-recovery-guide-v1.md) | [Buried inbox checklist](https://jdlee77.github.io/copilot-agent-templates/recovery.html) |
+| **Stop newsletters filling my inbox** | [Filter guide](inbox-filter-guide-v1.md) | [Newsletter checklist](https://jdlee77.github.io/copilot-agent-templates/filter.html) |
 
-You can ignore everything else on this page, including the buttons and menus at the top.
-
-**Buried in email after time away?** Read [the first hour](inbox-recovery-guide-v1.md#the-first-hour) of the inbox recovery guide. You can start it today, before you set up any agent.
+**Buried right now?** You can do [the first hour](inbox-recovery-guide-v1.md#the-first-hour) today, before you set up any agent.
 
 ## What you get
 
@@ -54,7 +57,7 @@ Ask Inbox Assistant to triage your inbox, and it sorts your email like this. (Th
 
 ## Choose an agent
 
-Start with Inbox Assistant. The others reuse most of its setup.
+Start with Inbox Assistant. The others reuse most of its setup. Each agent's page has its settings, limits and tests.
 
 | Agent | Use it to | Status |
 |---|---|---|
@@ -83,15 +86,17 @@ copilot-agent-templates/
 ├── My-Information/              Files you fill in, on your own PC
 ├── Agents/                      Text you copy into Copilot, one folder per agent
 ├── Agent-Template/              A blank starting point for a new agent
-├── docs/                        The phone checklist website
+├── docs/                        The phone checklists website
 ├── images/                      Pictures used on these pages
 ├── CONTRIBUTING.md              For people who change this project
 └── LICENSE                      Permission to use and share these files
 ```
 
-## Help improve it
+## Found a bug?
 
-If a step is confusing or does not match your screen, tell the person who sent you this link. If you have a GitHub account, you can also select **Issues** at the top of the page and write to us there. **Issues are public,** so leave out names, email text and pictures of your mailbox.
+**Some of these agents have not been fully tested.** If something doesn't work, or a step doesn't match your screen, please [report it as an issue](https://github.com/jdlee77/copilot-agent-templates/issues/new?template=bug-report.yml) so it can be fixed. You need a free GitHub account. Without one, tell the person who sent you this link.
+
+**Issues are public.** Leave out names, email text, work details and pictures of your mailbox.
 
 To change the files or add an agent, see [the notes for contributors](CONTRIBUTING.md).
 

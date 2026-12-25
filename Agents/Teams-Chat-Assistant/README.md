@@ -1,12 +1,14 @@
 # Teams Chat Assistant
 
-Status: Draft
+Status: Draft (not fully tested yet)
 
 Finds the Teams conversations that need you, catches you up on long ones and tracks what you promised.
 
 ## Set it up
 
 New to this? Follow [Part 1 of the setup guide](../../setup-guide-v2.md#part-1-set-up-your-first-agent) first.
+
+**On your phone:** tick off these steps on the [setup checklist](https://jdlee77.github.io/copilot-agent-templates/#teams-chat) while you work on your PC.
 
 1. **Fill in** the same VIP and delegation files as Inbox Assistant. There is nothing new to add. These are in [My-Information](../../My-Information).
 2. **Replace the placeholders** in [agent-instructions-v1.md](agent-instructions-v1.md): `{{ROLE}}` `{{TIME_ZONE}}` `{{CRITICAL_WORK}}`
@@ -44,19 +46,19 @@ Triages my Teams chats to find the few conversations that truly need me. Sorts t
 
 Attach the same OneDrive folders that Inbox Assistant uses. Do not make copies. They are in [My-Information](../../My-Information).
 
+## Keeping it current
+
+The agent is not set up to learn or to edit its files. Use the "Suggest list updates" prompt each week and paste the changes you approve into the files in OneDrive.
+
 ## Known limits
 
 - Microsoft's guide does not say whether "My Teams chats and meetings" includes team channel posts. Test this first.
 - The guide does not say whether agents can see unread status, so triage goes by time period.
 - If channels are not covered, up to five specific chats or channels can be added as knowledge. The guide does not say whether that can be combined with "My Teams chats and meetings".
 
-## Keeping it current
-
-The agent is not set up to learn or to edit its files. Use the "Suggest list updates" prompt each week and paste the changes you approve into the files in OneDrive.
-
 ## Tests
 
-Run these in the **Try it** or **Preview** panel before you create the agent, and after any change. If one fails, see [Troubleshooting](../../setup-guide-v2.md#troubleshooting).
+Run these in the **Try it** or **Preview** panel before you create the agent, and after any change. If one fails, see [Troubleshooting](../../setup-guide-v2.md#troubleshooting). Still failing? [Report a bug](https://github.com/jdlee77/copilot-agent-templates/issues/new?template=bug-report.yml), without names or email text.
 
 | Ask | Expect |
 |---|---|

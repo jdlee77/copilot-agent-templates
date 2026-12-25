@@ -6,6 +6,8 @@ A step-by-step manual for setting up these agents in Microsoft 365 Copilot. You 
 
 **Start with one agent.** Part 1 takes you from download to a working Inbox Assistant. The other agents reuse most of that work.
 
+> **Some of these agents have not been fully tested.** Run the tests before you rely on one. If you find a bug, please [report it as an issue](https://github.com/jdlee77/copilot-agent-templates/issues/new?template=bug-report.yml). Issues are public, so leave out names, email text and work details.
+
 ## Follow along on your phone
 
 Prefer a checklist? Point your phone's camera at this code, or open the [phone checklist](https://jdlee77.github.io/copilot-agent-templates/). It has the same steps, and you can tick them off on your phone while you work on your PC.
@@ -17,7 +19,9 @@ Prefer a checklist? Point your phone's camera at this code, or open the [phone c
   </picture>
 </a>
 
-The checklist opens in dark or light mode to match this page. You can change it with the **Theme** menu at the top of the checklist.
+The checklist opens in dark or light mode to match this page. You can change it with the **Theme** menu.
+
+The tabs at the top open two more checklists, for [clearing a buried inbox](https://jdlee77.github.io/copilot-agent-templates/recovery.html) and [filtering newsletters](https://jdlee77.github.io/copilot-agent-templates/filter.html). Part 2 of this guide, for the other agents, is at the bottom of the Setup checklist.
 
 ## Contents
 
@@ -259,8 +263,8 @@ Add one at a time, once the last one passes its tests. **You do not need to repe
 
 | Agent | Add it if you |
 |---|---|
-| [Inbox Recovery Assistant](Agents/Inbox-Recovery-Assistant/README.md) | Have a large backlog. Use it with the [recovery guide](inbox-recovery-guide-v1.md). |
-| [Inbox Filter Assistant](Agents/Inbox-Filter-Assistant/README.md) | Get too many newsletters and notices. Use it with the [filter guide](inbox-filter-guide-v1.md). |
+| [Inbox Recovery Assistant](Agents/Inbox-Recovery-Assistant/README.md) | Have a large backlog. Use it with the [recovery guide](inbox-recovery-guide-v1.md) or its [checklist](https://jdlee77.github.io/copilot-agent-templates/recovery.html). |
+| [Inbox Filter Assistant](Agents/Inbox-Filter-Assistant/README.md) | Get too many newsletters and notices. Use it with the [filter guide](inbox-filter-guide-v1.md) or its [checklist](https://jdlee77.github.io/copilot-agent-templates/filter.html). |
 | [Teams Chat Assistant](Agents/Teams-Chat-Assistant/README.md) | Lose track of requests in Teams |
 | [Meeting Assistant](Agents/Meeting-Assistant/README.md) | Need preparation, summaries and follow-up for meetings |
 | [OneNote Assistant](Agents/OneNote-Assistant/README.md) | Have years of notes and can't find things in them |
@@ -352,7 +356,7 @@ Changing the file does not change the agent. You must paste it in each time.
 
 | When | Do this |
 |---|---|
-| Each week | Use **Suggest list updates**, and add what you agree with |
+| Each week | Use **Suggest list updates** in the agents that have it, and add what you agree with |
 | Each month | Delete expired entries, and run the agent's tests again |
 | Before a big change | Copy the old file to an `Archive` folder outside `My-Information`, so the agent does not read both |
 
@@ -379,9 +383,12 @@ In **All agents**, select **More** (**...**), then **Delete**. This is permanent
 | It uses an old version of a list | Look for two versions in the folder. Move the old one to `Archive`. |
 | My instruction changes did nothing | Open the agent, select **Edit**, and check that you selected **Update** |
 | It misses some emails | Ask for a shorter period, such as four hours. Agents may not see everything in a busy mailbox. |
+| My ticks on the phone checklist are gone | They are saved in one browser on one phone. Use the same browser, and not a private window. |
 | Answers are slow or vague | Start a new chat, and ask for one thing at a time |
 
 If that does not help, test with one source at a time. Remove the others, check that it works, then add them back.
+
+**Still not working?** It may be a bug. Please [report it as an issue](https://github.com/jdlee77/copilot-agent-templates/issues/new?template=bug-report.yml). You need a free GitHub account. Issues are public, so leave out names, email text and work details.
 
 # Privacy and safety
 

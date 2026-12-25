@@ -6,6 +6,19 @@ Keep newsletters, promotions and automated notices out of your inbox, and still 
 
 **You set up a few rules once. After that, you read one short list a week.**
 
+> **The agent in this guide has not been fully tested.** Check its answers. If you find a bug, please [report it as an issue](https://github.com/jdlee77/copilot-agent-templates/issues/new?template=bug-report.yml). Issues are public, so leave out names, email text and work details.
+
+## Follow along on your phone
+
+Point your phone's camera at this code, or open the [newsletter checklist](https://jdlee77.github.io/copilot-agent-templates/filter.html). It has the same steps in a shorter form, and you can tick them off while you work on your PC.
+
+<a href="https://jdlee77.github.io/copilot-agent-templates/filter.html">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/filter-checklist-qr-dark.png">
+    <img src="images/filter-checklist-qr-light.png" alt="QR code that opens the newsletter checklist" width="200">
+  </picture>
+</a>
+
 ## Contents
 
 - [How it works](#how-it-works)

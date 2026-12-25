@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dig out of a buried inbox · Copilot Agent Templates</title>
+<meta name="description" content="A step-by-step checklist for working through a large email backlog.">
+<meta property="og:title" content="Dig out of a buried inbox">
+<meta property="og:description" content="A step-by-step checklist for working through a large email backlog.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://jdlee77.github.io/copilot-agent-templates/recovery.html">
+<meta property="og:image" content="https://jdlee77.github.io/copilot-agent-templates/social-preview.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#12232B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2312232B'/%3E%3Cpath d='M8 17l6 6 11-13' fill='none' stroke='%235CC8B4' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<script>
+// Use the theme from the QR code (?theme=dark or light), or the one chosen before, before the page appears.
+(() => {
+  const root = document.documentElement, valid = ['dark', 'light'];
+  const asked = new URLSearchParams(location.search).get('theme');
+  let theme = valid.includes(asked) ? asked : null;
+  try {
+    if (theme) localStorage.setItem('copilot-setup-theme', theme);
+    else theme = localStorage.getItem('copilot-setup-theme');
+  } catch {}
+  if (valid.includes(theme)) root.dataset.theme = theme;
+  if (asked !== null) history.replaceState(null, '', location.pathname + location.hash);
+})();
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <nav aria-label="Checklists"><a href="./">Setup</a><a href="recovery.html" aria-current="page">Buried inbox</a><a href="filter.html">Newsletters</a></nav>
+  <h1>Dig out of a buried inbox</h1>
+  <p>Follow along on your phone while you work on your PC. The first hour gives you a working inbox today.</p>
+  <div><label class="theme" id="themewrap" hidden>Theme <select id="theme"><option value="">Match this device</option><option value="dark">Dark</option><option value="light">Light</option></select></label></div>
+</header>
+<div class="bar" id="bar">
+  <div class="barrow"><strong id="now">Checklist</strong><label class="awake" id="awakewrap" hidden><input type="checkbox" id="awake" role="switch"> Keep screen on</label></div>
+  <div class="track" role="progressbar" aria-label="Progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="track"><span id="fill"></span></div>
+</div>
+<main>
+  <p class="saved" id="saved">Your ticks are saved on this device only. Nothing you do here is sent anywhere.</p>
+  <details class="step" id="r-ready" open>
+    <summary><span class="num">•</span><span class="ttl"><h2>Before you start</h2><span class="where">A quick check</span></span><span class="count" aria-hidden="true"></span></summary>
+    <div class="body">
+    <p>You don’t have to read every email, and you can stop after any step.</p>
+    <ul class="checks">
+      <li><label><input type="checkbox" id="r-ready-date"><span>I know my <b>return date</b>: the day I start handling new email again<small>This is usually today. Everything older is the backlog.</small></span></label></li>
+      <li><label><input type="checkbox" id="r-ready-hold"><span>I have not been told to preserve records, or I have asked that office first<small>This matters for a legal case, audit or records request.</small></span></label></li>
+      <li><label><input type="checkbox" id="r-ready-rule"><span>I will <b>archive, never delete</b>, and I won’t use <b>Sweep</b><small>Sweep can delete email, including future email.</small></span></label></li>
+    </ul>
+    <a class="next" href="#r-room">Next: make room</a>
+    </div>
+  </details>
+  <details class="step" id="r-room" open>
+    <summary><span class="num">1</span><span class="ttl"><h2>Make room</h2><span class="where">First hour, part 1. On your PC: Outlook</span></span><span class="count" aria-hidden="true"></span></summary>
+    <div class="body">
+    <p>This gets the backlog out of your way. Nothing is lost or archived yet.</p>
+    <ul class="checks">
+      <li><label><input type="checkbox" id="r-room-folder"><span>Right-click your email address in the folder list, and create a folder named <code>Backlog</code></span></label></li>
+      <li><label><input type="checkbox" id="r-room-three"><span>Move three emails you recognize into it: one old, one from the middle, one recent</span></label></li>
+      <li><label><input type="checkbox" id="r-room-ask"><span>If you have the agent, ask it to find those three<small>If it still misses some after an hour, move them back, leave the backlog in your inbox, and skip the next two boxes.</small></span></label></li>
+      <li><label><input type="checkbox" id="r-room-select"><span>Sort your inbox by date. Select the newest email from before your return date, scroll down, hold <b>Shift</b>, and select the last one</span></label></li>
+      <li><label><input type="checkbox" id="r-room-move"><span>Choose <b>Move to</b> > <code>Backlog</code>, and repeat until only new email is left<small>Do the Focused and Other tabs too.</small></span></label></li>
+    </ul>
+    <details class="stuck"><summary>Stuck?</summary><dl><dt>I don’t have the agent yet</dt><dd>That’s fine. Carry on, and set it up tomorrow.</dd><dt>There are thousands</dt><dd>Move a few hundred at a time.</dd></dl></details>
+    <a class="next" href="#r-urgent">Next: rescue the most urgent</a>
+    </div>
+  </details>
+  <details class="step" id="r-urgent" open>
+    <summary><span class="num">2</span><span class="ttl"><h2>Rescue the most urgent</h2><span class="where">First hour, part 2. On your PC: Copilot and Outlook</span></span><span class="count" aria-hidden="true"></span></summary>
+    <div class="body">
+    <p>Find what can’t wait another day.</p>
+    <p class="note">You can stop after this step. Your inbox works again.</p>
+    <ul class="checks">
+      <li><label><input type="checkbox" id="r-urgent-vip"><span>Ask the agent: <q>Rescue pass: VIP.</q><small>No agent? Search Backlog for from: and each important person’s name.</small></span></label></li>
+      <li><label><input type="checkbox" id="r-urgent-dead"><span>Ask: <q>Rescue pass: Deadlines.</q></span></label></li>
+      <li><label><input type="checkbox" id="r-urgent-read"><span>Open each email it lists, and <b>flag</b> any that need action</span></label></li>
+      <li><label><input type="checkbox" id="r-urgent-three"><span>Reply to three at most: the ones where another day would do harm</span></label></li>
+      <li><label><input type="checkbox" id="r-urgent-tell"><span>Tell your manager, team and closest partners you are catching up<small>Ask them to resend anything urgent with “Still needed” in the subject.</small></span></label></li>
+    </ul>
+    <a class="next" href="#r-agent">Next: get ready for the rest</a>
+    </div>
+  </details>
+  <details class="step" id="r-agent" open>
+    <summary><span class="num">3</span><span class="ttl"><h2>Get ready for the rest</h2><span class="where">On your PC: once</span></span><span class="count" aria-hidden="true"></span></summary>
+    <div class="body">
+    <p>You need these before you clear anything.</p>
+    <ul class="checks">
+      <li><label><input type="checkbox" id="r-agent-inbox"><span><b>Inbox Assistant</b> is set up, for new email<small>Use the Setup checklist.</small></span></label></li>
+      <li><label><input type="checkbox" id="r-agent-setup"><span><b>Inbox Recovery Assistant</b> is set up, and passes its tests</span></label></li>
+      <li><label><input type="checkbox" id="r-agent-log"><span>My two dates are in <code>Recovery-Log/recovery-log-v1.md</code></span></label></li>
+      <li><label><input type="checkbox" id="r-agent-it"><span>I asked IT whether old email is deleted automatically, and whether I have an online archive<small>If email is close to being deleted, work on it first.</small></span></label></li>
+    </ul>
+    <a class="next" href="#r-pass">Next: rescue what matters</a>
+    </div>
+  </details>
+  <details class="step" id="r-pass" open>
+    <summary><span class="num">4</span><span class="ttl"><h2>Rescue what matters</h2><span class="where">Two or three sessions</span></span><span class="count" aria-hidden="true"></span></summary>
+    <div class="body">
+    <p>For each pass, use the starter prompt <b>Rescue pass</b>. Then run the matching Outlook searches from the guide, flag what matters, and mark your log.</p>
+    <ul class="checks">
+      <li><label><input type="checkbox" id="r-pass-vip"><span>VIP</span></label></li>
+      <li><label><input type="checkbox" id="r-pass-un"><span>Unanswered</span></label></li>
+      <li><label><input type="checkbox" id="r-pass-dead"><span>Deadlines</span></label></li>
+      <li><label><input type="checkbox" id="r-pass-ob"><span>Obligations</span></label></li>
+      <li><label><input type="checkbox" id="r-pass-people"><span>People</span></label></li>
+      <li><label><input type="checkbox" id="r-pass-press"><span>Pressure</span></label></li>
+      <li><label><input type="checkbox" id="r-pass-crit"><span>Critical work</span></label></li>
+      <li class="sub">Four places people forget</li>
+      <li><label><input type="checkbox" id="r-pass-junk"><span><b>Junk Email</b><small>Don’t open anything suspicious.</small></span></label></li>
+      <li><label><input type="checkbox" id="r-pass-flag"><span>Email you flagged before<small>Search hasflag:true</small></span></label></li>
+      <li><label><input type="checkbox" id="r-pass-cal"><span>Calendar invitations you never answered</span></label></li>
+      <li><label><input type="checkbox" id="r-pass-teams"><span>Teams messages that say “see my email”</span></label></li>
+    </ul>
+    <details class="stuck"><summary>Stuck?</summary><dl><dt>The agent didn’t cover everything</dt><dd>Ask: <q>Continue this pass for [first date] to [last date].</q></dd><dt>It lists something under CHECK FIRST</dt><dd>Don’t click, open or reply. Contact the person another way, or report it.</dd></dl></details>
+    <a class="next" href="#r-bulk">Next: clear the bulk email</a>
+    </div>
+  </details>
+  <details class="step" id="r-bulk" open>
+    <summary><span class="num">5</span><span class="ttl"><h2>Clear the bulk email</h2><span class="where">On your PC: Copilot, then Outlook</span></span><span class="count" aria-hidden="true"></span></summary>
+    <div class="body">
+    <p>The quickest way to shrink the pile.</p>
+    <ul class="checks">
+      <li><label><input type="checkbox" id="r-bulk-find"><span>Use the starter prompt <b>Find bulk senders</b></span></label></li>
+      <li><label><input type="checkbox" id="r-bulk-ok"><span>Approve only newsletters, notices and mass mailings that never need action<small>Not bills, renewals, alerts or account notices.</small></span></label></li>
+      <li><label><input type="checkbox" id="r-bulk-arch"><span>For each one, search <code>Backlog</code> for its address, look down the subjects, then <b>Archive</b></span></label></li>
+      <li><label><input type="checkbox" id="r-bulk-log"><span>Write the number of senders and emails in your log</span></label></li>
+    </ul>
+    <a class="next" href="#r-batch">Next: clear one batch</a>
+    </div>
+  </details>
+  <details class="step" id="r-batch" open>
+    <summary><span class="num">6</span><span class="ttl"><h2>Clear one batch</h2><span class="where">On your PC: newest first</span></span><span class="count" aria-hidden="true"></span></summary>
+    <div class="body">
+    <p>Start with the most recent week. When this batch is archived, start another.</p>
+    <ul class="checks">
+      <li><label><input type="checkbox" id="r-batch-check"><span>Use the starter prompt <b>Check a batch</b></span></label></li>
+      <li><label><input type="checkbox" id="r-batch-count"><span>The agent’s count is close to Outlook’s<small>If it is clearly lower, use one day, then half a day.</small></span></label></li>
+      <li><label><input type="checkbox" id="r-batch-second"><span>Use <b>Take a second look</b> for the same dates</span></label></li>
+      <li><label><input type="checkbox" id="r-batch-eye"><span>I looked down the senders and subjects myself</span></label></li>
+      <li><label><input type="checkbox" id="r-batch-search"><span>I searched for <code>urgent OR deadline OR "following up"</code></span></label></li>
+      <li><label><input type="checkbox" id="r-batch-flag"><span>Everything significant is flagged or done</span></label></li>
+      <li><label><input type="checkbox" id="r-batch-arch"><span>Archived everything that is <b>not flagged</b></span></label></li>
+      <li><label><input type="checkbox" id="r-batch-log"><span>Logged the dates, counts and checks</span></label></li>
+    </ul>
+    <button type="button" class="btn repeat" hidden>Start another batch</button>
+    <a class="next" href="#r-done">Next: finish</a>
+    </div>
+  </details>
+  <details class="step" id="r-done" open>
+    <summary><span class="num">7</span><span class="ttl"><h2>Finish</h2><span class="where">When every batch is archived</span></span><span class="count" aria-hidden="true"></span></summary>
+    <div class="body">
+    <p>An empty inbox is not the goal. A next step for everything that matters is.</p>
+    <ul class="checks">
+      <li><label><input type="checkbox" id="r-done-gaps"><span>My log has no gaps between dates</span></label></li>
+      <li><label><input type="checkbox" id="r-done-plan"><span>Every flagged email has a date or an owner</span></label></li>
+      <li><label><input type="checkbox" id="r-done-other"><span>Shared mailboxes and any online archive are checked</span></label></li>
+      <li><label><input type="checkbox" id="r-done-back"><span>The last flagged emails are back in my inbox</span></label></li>
+      <li><label><input type="checkbox" id="r-done-vip"><span>I added anyone I nearly missed to my VIP list</span></label></li>
+    </ul>
+    </div>
+  </details>
+  <section class="finish" id="finish" hidden><h2>You’re caught up</h2><p>Use only Inbox Assistant from here. To stop newsletters piling up again, try the <a href='filter.html'>newsletter filter</a>.</p></section>
+</main>
+<footer>
+  <p><b>Keep it private.</b> Fill in the files on your PC only. Never upload them to GitHub, because this project is public.</p>
+  <p><a href="https://github.com/jdlee77/copilot-agent-templates/blob/main/inbox-recovery-guide-v1.md">Full recovery guide</a> <a href="https://github.com/jdlee77/copilot-agent-templates/blob/main/setup-guide-v2.md">Full setup guide</a> <a href="https://github.com/jdlee77/copilot-agent-templates">Project page</a></p>
+  <p>Some of these agents have not been fully tested, and buttons in Copilot may look a little different. Found a bug? <a href="https://github.com/jdlee77/copilot-agent-templates/issues/new?template=bug-report.yml">Report it</a>. Reports are public, so leave out names and email text.</p>
+  <button type="button" class="btn quiet" id="reset" hidden>Clear all ticks</button>
+  <p class="credit">By <a href="https://jdlee77.github.io">Jon Lee</a>, under the <a href="https://github.com/jdlee77/copilot-agent-templates/blob/main/LICENSE">MIT License</a>. Not affiliated with Microsoft.</p>
+</footer>
+<script src="checklist.js"></script>
+</body>
+</html>

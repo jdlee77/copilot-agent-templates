@@ -9,8 +9,13 @@
   let saved = {};
   let canSave = true;
   try { saved = JSON.parse(localStorage.getItem(KEY)) || {}; } catch { canSave = false; }
-  const save = () => {
-    try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch { canSave = false; }
+  // Read again before writing, so checklists open in other tabs keep their ticks.
+  const save = list => {
+    try {
+      saved = JSON.parse(localStorage.getItem(KEY)) || {};
+      list.forEach(b => { if (b.checked) saved[b.id] = 1; else delete saved[b.id]; });
+      localStorage.setItem(KEY, JSON.stringify(saved));
+    } catch { canSave = false; }
     if (!canSave) $('saved').textContent = 'This browser is not saving your ticks. Keep this page open until you finish.';
   };
 
@@ -42,8 +47,7 @@
   for (const box of boxes) {
     box.checked = !!saved[box.id];
     box.addEventListener('change', () => {
-      if (box.checked) saved[box.id] = 1; else delete saved[box.id];
-      save(); update();
+      save([box]); update();
     });
   }
 
@@ -52,7 +56,7 @@
     else if (target.matches('.agent')) target.open = true;
     target.scrollIntoView();
   };
-  document.querySelectorAll('.next').forEach(link => link.addEventListener('click', e => {
+  document.querySelectorAll('.next[href^="#"]').forEach(link => link.addEventListener('click', e => {
     e.preventDefault();
     const target = document.querySelector(link.hash);
     show(target);
@@ -68,8 +72,8 @@
   // Send the project link to the PC, with the phone's own share menu if it has one.
   const link = 'https://github.com/jdlee77/copilot-agent-templates';
   const share = document.querySelector('.share');
-  share.hidden = false;
-  share.addEventListener('click', async () => {
+  if (share) share.hidden = false;
+  share?.addEventListener('click', async () => {
     try {
       if (navigator.share) await navigator.share({ title: 'Copilot Agent Templates', url: link });
       else { await navigator.clipboard.writeText(link); share.textContent = 'Link copied. Paste it into an email to yourself.'; }
@@ -107,13 +111,23 @@
     } catch { /* The theme still changes for this visit. */ }
   });
 
+  // Steps people repeat, such as a batch or a week, can be cleared on their own.
+  document.querySelectorAll('.repeat').forEach(button => {
+    button.hidden = false;
+    button.addEventListener('click', () => {
+      const group = button.closest('.step');
+      const list = [...group.querySelectorAll('.checks input')];
+      list.forEach(b => { b.checked = false; });
+      save(list); update(); show(group);
+    });
+  });
+
   const reset = $('reset');
   reset.hidden = false;
   reset.addEventListener('click', () => {
     if (!confirm('Clear every tick on this page and start again?')) return;
-    saved = {}; save();
     boxes.forEach(b => { b.checked = false; });
-    update(); show(steps[0]);
+    save(boxes); update(); show(steps[0]);
     window.scrollTo(0, 0);
   });
 })();

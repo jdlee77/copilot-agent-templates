@@ -29,6 +29,7 @@
 </head>
 <body>
 <header class="hero">
+  <nav aria-label="Checklists"><a href="./" aria-current="page">Setup</a><a href="recovery.html">Buried inbox</a><a href="filter.html">Newsletters</a></nav>
   <h1>Set up your first Copilot agent</h1>
   <p>Follow along here on your phone while you work on your PC. Tick each box as you go.</p>
   <div><label class="theme" id="themewrap" hidden>Theme <select id="theme"><option value="">Match this device</option><option value="dark">Dark</option><option value="light">Light</option></select></label></div>
@@ -209,6 +210,7 @@
       <li><label><input type="checkbox" id="inbox-recovery-tests"><span>Run the tests on the agent’s page</span></label></li>
       <li><label><input type="checkbox" id="inbox-recovery-create"><span>Select <b>Create</b></span></label></li>
     </ul>
+    <a class="next" href="recovery.html">Next: work through the backlog</a>
     </div></details>
   <details class="agent" id="inbox-filter"><summary><span class="ttl"><h3>Inbox Filter Assistant</h3><span class="where">For too many newsletters and notices</span></span><span class="count" aria-hidden="true"></span></summary>
     <div class="body"><p>On your PC, open <b>Agents</b> &gt; <b>Inbox-Filter-Assistant</b>, on the project page and in your OneDrive folder. <a href="https://github.com/jdlee77/copilot-agent-templates/blob/main/Agents/Inbox-Filter-Assistant/README.md">See its page</a>, or the <a href="https://github.com/jdlee77/copilot-agent-templates/blob/main/inbox-filter-guide-v1.md">filter guide</a>.</p>
@@ -231,12 +233,8 @@
       <li><label><input type="checkbox" id="inbox-filter-prompts"><span>Add the starter prompts</span></label></li>
       <li><label><input type="checkbox" id="inbox-filter-tests"><span>Run the tests on the agent’s page</span></label></li>
       <li><label><input type="checkbox" id="inbox-filter-create"><span>Select <b>Create</b></span></label></li>
-      <li class="sub">Set up your first rules</li>
-      <li><label><input type="checkbox" id="inbox-filter-find"><span>Use the starter prompt <b>Find emails to filter</b>, and approve up to 5 senders</span></label></li>
-      <li><label><input type="checkbox" id="inbox-filter-write"><span>Use <b>Write my rules</b>, then create each rule in Outlook<small>Check the address, the folder, and that it says move, not delete.</small></span></label></li>
-      <li><label><input type="checkbox" id="inbox-filter-log"><span>Add each sender to <code>filtered-senders-v1.md</code></span></label></li>
-      <li><label><input type="checkbox" id="inbox-filter-digest"><span>Ask for the <b>Weekly digest</b></span></label></li>
     </ul>
+    <a class="next" href="filter.html">Next: set up your rules</a>
     </div></details>
   <details class="agent" id="teams-chat"><summary><span class="ttl"><h3>Teams Chat Assistant</h3><span class="where">For requests that get lost in Teams</span></span><span class="count" aria-hidden="true"></span></summary>
     <div class="body"><p>On your PC, open <b>Agents</b> &gt; <b>Teams-Chat-Assistant</b>, on the project page and in your OneDrive folder. <a href="https://github.com/jdlee77/copilot-agent-templates/blob/main/Agents/Teams-Chat-Assistant/README.md">See its page</a></p>
@@ -330,7 +328,7 @@
 <footer>
   <p><b>Keep it private.</b> Fill in the files on your PC only. Never upload them to GitHub, because this project is public.</p>
   <p><a href="https://github.com/jdlee77/copilot-agent-templates/blob/main/setup-guide-v2.md">Full setup guide</a> <a href="https://github.com/jdlee77/copilot-agent-templates/blob/main/inbox-recovery-guide-v1.md#the-first-hour">Buried in email? The first hour</a> <a href="https://github.com/jdlee77/copilot-agent-templates">Project page</a></p>
-  <p>These are early versions, so test each agent before you rely on it. Buttons in Copilot may look a little different.</p>
+  <p>Some of these agents have not been fully tested, and buttons in Copilot may look a little different. Found a bug? <a href="https://github.com/jdlee77/copilot-agent-templates/issues/new?template=bug-report.yml">Report it</a>. Reports are public, so leave out names and email text.</p>
   <button type="button" class="btn quiet" id="reset" hidden>Clear all ticks</button>
   <p class="credit">By <a href="https://jdlee77.github.io">Jon Lee</a>, under the <a href="https://github.com/jdlee77/copilot-agent-templates/blob/main/LICENSE">MIT License</a>. Not affiliated with Microsoft.</p>
 </footer>

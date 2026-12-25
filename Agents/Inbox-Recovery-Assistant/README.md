@@ -1,6 +1,6 @@
 # Inbox Recovery Assistant
 
-Status: Draft
+Status: Draft (not fully tested yet)
 
 For someone who has been away from email, or is buried in it. It finds the emails that may still matter, then helps clear the rest in small, checked batches. Use it until the backlog is gone, then use only [Inbox Assistant](../Inbox-Assistant/README.md).
 
@@ -9,6 +9,8 @@ For someone who has been away from email, or is buried in it. It finds the email
 ## Set it up
 
 New to this? Follow [Part 1 of the setup guide](../../setup-guide-v2.md#part-1-set-up-your-first-agent) first.
+
+**On your phone:** tick off these steps on the [setup checklist](https://jdlee77.github.io/copilot-agent-templates/#inbox-recovery) while you work on your PC. Then use the [buried inbox checklist](https://jdlee77.github.io/copilot-agent-templates/recovery.html) to work through the backlog.
 
 1. **Fill in** the same VIP and delegation files as Inbox Assistant, and the two dates in `Recovery-Log/recovery-log-v1.md`. These are in [My-Information](../../My-Information).
 2. **Replace the placeholders** in [agent-instructions-v1.md](agent-instructions-v1.md): `{{ROLE}}` `{{BACKLOG_START}}` `{{RETURN_DATE}}` `{{TIME_ZONE}}` `{{CRITICAL_WORK}}`
@@ -54,6 +56,10 @@ Attach the same OneDrive folders that Inbox Assistant uses. Do not make copies. 
 
 Do not attach the `Recovery-Log` folder. The log is for you.
 
+## Keeping it current
+
+This agent is temporary. As you work, add anyone you nearly missed to `people-v1.md`, and keep your recovery log up to date. When the backlog is gone, use only Inbox Assistant.
+
 ## Known limits
 
 - Microsoft does not say how many emails an agent can read at once, or whether it reads subfolders. The guide tests both, and checks every batch a second way.
@@ -62,7 +68,7 @@ Do not attach the `Recovery-Log` folder. The log is for you.
 
 ## Tests
 
-Run these in the **Try it** or **Preview** panel before you create the agent, and after any change. If one fails, see [Troubleshooting](../../setup-guide-v2.md#troubleshooting).
+Run these in the **Try it** or **Preview** panel before you create the agent, and after any change. If one fails, see [Troubleshooting](../../setup-guide-v2.md#troubleshooting). Still failing? [Report a bug](https://github.com/jdlee77/copilot-agent-templates/issues/new?template=bug-report.yml), without names or email text.
 
 | Ask | Expect |
 |---|---|

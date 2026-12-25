@@ -1,12 +1,14 @@
 # Meeting Assistant
 
-Status: Draft
+Status: Draft (not fully tested yet)
 
 Prepares you for meetings, summarizes them, and drafts agendas and follow-up. For a quick look at today's meetings, use Inbox Assistant.
 
 ## Set it up
 
 New to this? Follow [Part 1 of the setup guide](../../setup-guide-v2.md#part-1-set-up-your-first-agent) first.
+
+**On your phone:** tick off these steps on the [setup checklist](https://jdlee77.github.io/copilot-agent-templates/#meeting) while you work on your PC.
 
 1. **Fill in** `Recurring-Meetings/recurring-meetings-v1.md`, and the same VIP and delegation files as Inbox Assistant. These are in [My-Information](../../My-Information).
 2. **Replace the placeholders** in [agent-instructions-v1.md](agent-instructions-v1.md): `{{ROLE}}` `{{TIME_ZONE}}`
@@ -68,9 +70,15 @@ Inbox Assistant gives a quick look at today's meetings. Use this agent for full 
 
 The agent is not set up to learn or to edit its files. Use the "Suggest list updates" prompt each month and paste the changes you approve into the file in OneDrive.
 
+## Known limits
+
+- It can only summarize a meeting that has a transcript, a chat or notes.
+- It may not be able to read Teams meeting notes. See [Meeting notes](#meeting-notes).
+- It cannot send follow-up or change your calendar.
+
 ## Tests
 
-Run these in the **Try it** or **Preview** panel before you create the agent, and after any change. If one fails, see [Troubleshooting](../../setup-guide-v2.md#troubleshooting).
+Run these in the **Try it** or **Preview** panel before you create the agent, and after any change. If one fails, see [Troubleshooting](../../setup-guide-v2.md#troubleshooting). Still failing? [Report a bug](https://github.com/jdlee77/copilot-agent-templates/issues/new?template=bug-report.yml), without names or email text.
 
 | Ask | Expect |
 |---|---|

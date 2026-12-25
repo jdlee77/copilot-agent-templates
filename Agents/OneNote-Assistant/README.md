@@ -1,12 +1,14 @@
 # OneNote Assistant
 
-Status: Draft
+Status: Draft (not fully tested yet)
 
 Finds answers in your notes, writes a brief on any topic you have written about, and cleans up rough notes.
 
 ## Set it up
 
 New to this? Follow [Part 1 of the setup guide](../../setup-guide-v2.md#part-1-set-up-your-first-agent) first.
+
+**On your phone:** tick off these steps on the [setup checklist](https://jdlee77.github.io/copilot-agent-templates/#onenote) while you work on your PC.
 
 1. **Fill in** the same delegation file as Inbox Assistant. `Note-Formats/note-formats-v1.md` works as it is. These are in [My-Information](../../My-Information).
 2. **Replace the placeholders** in [agent-instructions-v1.md](agent-instructions-v1.md): `{{ROLE}}` `{{TIME_ZONE}}`
@@ -48,19 +50,23 @@ Finds answers in my OneNote notebooks and Markdown notes, and shows where each o
 - Do not add email, Teams or web sources. This agent answers only from notes.
 - Leave out notebooks and folders with personal, personnel or other sensitive notes.
 
+## Difference from Meeting Assistant
+
+Meeting Assistant handles one meeting at a time, using the calendar, transcripts and notes. Use this agent to search across all your notes.
+
+## Keeping it current
+
+New notes in an attached notebook or folder need no setup. If you start a new notebook or folder, add it under **Knowledge**, then select **Update**. Change the layouts in `note-formats-v1.md` whenever you like.
+
 ## Known limits
 
 - Microsoft's guide says to choose whole notebooks in the file picker. Single pages and OneNote links are not supported.
 - The guide allows up to 50 OneDrive files for each agent. It does not say how a folder counts toward that limit, or whether subfolders are included. Start with small folders of notes and test them.
 - The guide does not say whether handwriting, drawings or images in OneNote can be read.
 
-## Difference from Meeting Assistant
-
-Meeting Assistant handles one meeting at a time, using the calendar, transcripts and notes. Use this agent to search across all your notes.
-
 ## Tests
 
-Run these in the **Try it** or **Preview** panel before you create the agent, and after any change. If one fails, see [Troubleshooting](../../setup-guide-v2.md#troubleshooting).
+Run these in the **Try it** or **Preview** panel before you create the agent, and after any change. If one fails, see [Troubleshooting](../../setup-guide-v2.md#troubleshooting). Still failing? [Report a bug](https://github.com/jdlee77/copilot-agent-templates/issues/new?template=bug-report.yml), without names or email text.
 
 | Ask | Expect |
 |---|---|

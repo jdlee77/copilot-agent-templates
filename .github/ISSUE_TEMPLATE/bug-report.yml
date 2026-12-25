@@ -1,0 +1,44 @@
+name: Report a bug
+description: Something doesn't work, or a step doesn't match your screen
+title: "Bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report is public.** Leave out names, email text, work details and pictures of your mailbox.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where is the problem?
+      options:
+        - Inbox Assistant
+        - Inbox Recovery Assistant
+        - Inbox Filter Assistant
+        - Teams Chat Assistant
+        - Meeting Assistant
+        - OneNote Assistant
+        - Planner Assistant
+        - A guide or README
+        - A phone checklist
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: Say which step or starter prompt you were using.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Before you send
+      options:
+        - label: I left out names, email text and work details
+          required: true

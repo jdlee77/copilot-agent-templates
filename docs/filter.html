@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Filter the noise, keep what’s useful · Copilot Agent Templates</title>
+<meta name="description" content="A step-by-step checklist for filtering newsletters and reading a ranked weekly digest.">
+<meta property="og:title" content="Filter the noise, keep what’s useful">
+<meta property="og:description" content="A step-by-step checklist for filtering newsletters and reading a ranked weekly digest.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://jdlee77.github.io/copilot-agent-templates/filter.html">
+<meta property="og:image" content="https://jdlee77.github.io/copilot-agent-templates/social-preview.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#12232B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2312232B'/%3E%3Cpath d='M8 17l6 6 11-13' fill='none' stroke='%235CC8B4' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<script>
+// Use the theme from the QR code (?theme=dark or light), or the one chosen before, before the page appears.
+(() => {
+  const root = document.documentElement, valid = ['dark', 'light'];
+  const asked = new URLSearchParams(location.search).get('theme');
+  let theme = valid.includes(asked) ? asked : null;
+  try {
+    if (theme) localStorage.setItem('copilot-setup-theme', theme);
+    else theme = localStorage.getItem('copilot-setup-theme');
+  } catch {}
+  if (valid.includes(theme)) root.dataset.theme = theme;
+  if (asked !== null) history.replaceState(null, '', location.pathname + location.hash);
+})();
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <nav aria-label="Checklists"><a href="./">Setup</a><a href="recovery.html">Buried inbox</a><a href="filter.html" aria-current="page">Newsletters</a></nav>
+  <h1>Filter the noise, keep what’s useful</h1>
+  <p>Move newsletters and notices out of your inbox, then read one ranked list a week.</p>
+  <div><label class="theme" id="themewrap" hidden>Theme <select id="theme"><option value="">Match this device</option><option value="dark">Dark</option><option value="light">Light</option></select></label></div>
+</header>
+<div class="bar" id="bar">
+  <div class="barrow"><strong id="now">Checklist</strong><label class="awake" id="awakewrap" hidden><input type="checkbox" id="awake" role="switch"> Keep screen on</label></div>
+  <div class="track" role="progressbar" aria-label="Progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="track"><span id="fill"></span></div>
+</div>
+<main>
+  <p class="saved" id="saved">Your ticks are saved on this device only. Nothing you do here is sent anywhere.</p>
+  <details class="step" id="f-ready" open>
+    <summary><span class="num">•</span><span class="ttl"><h2>Before you start</h2><span class="where">A quick check</span></span><span class="count" aria-hidden="true"></span></summary>
+    <div class="body">
+    <p>You set up a few rules once. Then you read one short list a week.</p>
+    <ul class="checks">
+      <li><label><input type="checkbox" id="f-ready-agent"><span><b>Inbox Filter Assistant</b> is set up, and passes its tests<small>Use the Setup checklist.</small></span></label></li>
+      <li><label><input type="checkbox" id="f-ready-folder"><span>Outlook has a folder named <code>Skim</code></span></label></li>
+      <li><label><input type="checkbox" id="f-ready-vip"><span>My VIP list is up to date</span></label></li>
+      <li><label><input type="checkbox" id="f-ready-move"><span>My rules will <b>move</b> email, never delete it</span></label></li>
+    </ul>
+    <a class="next" href="#f-topics">Next: choose your topics</a>
+    </div>
+  </details>
+  <details class="step" id="f-topics" open>
+    <summary><span class="num">1</span><span class="ttl"><h2>Choose your topics</h2><span class="where">On your PC: Copilot, then Notepad</span></span><span class="count" aria-hidden="true"></span></summary>
+    <div class="body">
+    <p>The ranking is only as good as this list.</p>
+    <ul class="checks">
+      <li><label><input type="checkbox" id="f-topics-ask"><span>Use the starter prompt <b>Build my topic list</b></span></label></li>
+      <li><label><input type="checkbox" id="f-topics-edit"><span>Put the topics I agree with in <code>Inbox-Filter/interests-v1.md</code></span></label></li>
+      <li><label><input type="checkbox" id="f-topics-weight"><span>Each topic has a weight: 3, 2 or 1<small>Give a 3 to three topics at most.</small></span></label></li>
+      <li><label><input type="checkbox" id="f-topics-spec"><span>Each topic is specific<small>“Grants for training equipment” works. “Funding” matches almost everything.</small></span></label></li>
+      <li><label><input type="checkbox" id="f-topics-ignore"><span>What I never want to see is listed under <b>Ignore</b></span></label></li>
+      <li><label><input type="checkbox" id="f-topics-save"><span>The samples are gone, and the file is saved</span></label></li>
+    </ul>
+    <a class="next" href="#f-rules">Next: set up five rules</a>
+    </div>
+  </details>
+  <details class="step" id="f-rules" open>
+    <summary><span class="num">2</span><span class="ttl"><h2>Set up your first five rules</h2><span class="where">On your PC: Copilot, then Outlook</span></span><span class="count" aria-hidden="true"></span></summary>
+    <div class="body">
+    <p>Never filter a VIP, a real person, a bill, a sign-in notice or an alert about your critical work.</p>
+    <ul class="checks">
+      <li><label><input type="checkbox" id="f-rules-find"><span>Use the starter prompt <b>Find emails to filter</b></span></label></li>
+      <li><label><input type="checkbox" id="f-rules-open"><span>I opened a recent email from each sender, and never needed to act on one</span></label></li>
+      <li><label><input type="checkbox" id="f-rules-write"><span>Use <b>Write my rules</b> for the senders I approve</span></label></li>
+      <li><label><input type="checkbox" id="f-rules-make"><span>Create each rule in Outlook<small>Paste the request into Copilot in Outlook, or right-click an email and choose Rules > Create rule.</small></span></label></li>
+      <li><label><input type="checkbox" id="f-rules-check"><span>Each rule has the <b>exact address</b>, the <code>Skim</code> folder, and says <b>move</b></span></label></li>
+      <li><label><input type="checkbox" id="f-rules-list"><span>Every sender is in <code>filtered-senders-v1.md</code><small>This is how the agent finds the email later.</small></span></label></li>
+      <li><label><input type="checkbox" id="f-rules-run"><span>Optional: run the rules on email I already have</span></label></li>
+    </ul>
+    <details class="stuck"><summary>Stuck?</summary><dl><dt>Copilot can’t create the rule</dt><dd>Create it by hand in Outlook.</dd><dt>A rule isn’t working</dt><dd>Move it higher in the list. A rule above it may have Stop processing more rules turned on.</dd><dt>A newsletter still reaches my inbox</dt><dd>It may use a second address. Add another rule.</dd></dl></details>
+    <a class="next" href="#f-digest">Next: read your digest</a>
+    </div>
+  </details>
+  <details class="step" id="f-digest" open>
+    <summary><span class="num">3</span><span class="ttl"><h2>Read your weekly digest</h2><span class="where">Once a week</span></span><span class="count" aria-hidden="true"></span></summary>
+    <div class="body">
+    <p>Use the starter prompt <b>Weekly digest</b>, then skim it in this order.</p>
+    <ul class="checks">
+      <li><label><input type="checkbox" id="f-digest-ask"><span>I asked for the digest</span></label></li>
+      <li><label><input type="checkbox" id="f-digest-inbox"><span><b>Should be in your inbox:</b> dealt with</span></label></li>
+      <li><label><input type="checkbox" id="f-digest-worth"><span><b>Worth your time (7 to 10):</b> read</span></label></li>
+      <li><label><input type="checkbox" id="f-digest-maybe"><span><b>Maybe (4 to 6):</b> headlines skimmed</span></label></li>
+      <li><label><input type="checkbox" id="f-digest-tune"><span>Something scored wrong? Use <b>Tune my ranking</b>, and paste the change into my topics</span></label></li>
+    </ul>
+    <button type="button" class="btn repeat" hidden>Start a new week</button>
+    <details class="stuck"><summary>Stuck?</summary><dl><dt>The digest is empty</dt><dd>Check that each sender is in filtered-senders-v1.md with the exact address. Then ask for the last 3 days.</dd><dt>Everything scores the same</dt><dd>Your topics are too broad, or too many have a weight of 3.</dd><dt>It’s too long</dt><dd>Ask: <q>Show only stories that scored 7 or more.</q></dd></dl></details>
+    <a class="next" href="#f-mistakes">Next: check for mistakes</a>
+    </div>
+  </details>
+  <details class="step" id="f-mistakes" open>
+    <summary><span class="num">4</span><span class="ttl"><h2>Check for mistakes</h2><span class="where">For the first two weeks</span></span><span class="count" aria-hidden="true"></span></summary>
+    <div class="body">
+    <p>Make sure nothing important is being hidden.</p>
+    <ul class="checks">
+      <li><label><input type="checkbox" id="f-mistakes-w1"><span>Week 1: looked down the <code>Skim</code> folder myself</span></label></li>
+      <li><label><input type="checkbox" id="f-mistakes-a1"><span>Week 1: used the starter prompt <b>Check for mistakes</b></span></label></li>
+      <li><label><input type="checkbox" id="f-mistakes-w2"><span>Week 2: looked down the <code>Skim</code> folder myself</span></label></li>
+      <li><label><input type="checkbox" id="f-mistakes-a2"><span>Week 2: used <b>Check for mistakes</b></span></label></li>
+      <li><label><input type="checkbox" id="f-mistakes-more"><span>No mistakes for two weeks, so I can add five more rules</span></label></li>
+    </ul>
+    <details class="stuck"><summary>Stuck?</summary><dl><dt>A rule caught something important</dt><dd>Move the email back, turn the rule off, and delete the sender from filtered-senders-v1.md. If you can’t afford to miss them, add them to your VIP list.</dd></dl></details>
+    <a class="next" href="#f-month">Next: do the monthly tidy-up</a>
+    </div>
+  </details>
+  <details class="step" id="f-month" open>
+    <summary><span class="num">5</span><span class="ttl"><h2>Monthly tidy-up</h2><span class="where">Once a month</span></span><span class="count" aria-hidden="true"></span></summary>
+    <div class="body">
+    <p>Keep the list short and useful.</p>
+    <ul class="checks">
+      <li><label><input type="checkbox" id="f-month-review"><span>Use the starter prompt <b>Review my senders</b></span></label></li>
+      <li><label><input type="checkbox" id="f-month-unsub"><span>Unsubscribed from newsletters that never score 4 or more<small>Only if you recognize the sender. Then delete the rule and the entry.</small></span></label></li>
+      <li><label><input type="checkbox" id="f-month-arch"><span>Archived email older than 30 days in <code>Skim</code><small>Don’t delete it, and don’t use Sweep.</small></span></label></li>
+      <li><label><input type="checkbox" id="f-month-match"><span>My rules and <code>filtered-senders-v1.md</code> match</span></label></li>
+    </ul>
+    <button type="button" class="btn repeat" hidden>Start a new month</button>
+    </div>
+  </details>
+  <section class="finish" id="finish" hidden><h2>Your filter is running</h2><p>Come back each week for the digest, and each month for the tidy-up.</p></section>
+</main>
+<footer>
+  <p><b>Keep it private.</b> Fill in the files on your PC only. Never upload them to GitHub, because this project is public.</p>
+  <p><a href="https://github.com/jdlee77/copilot-agent-templates/blob/main/inbox-filter-guide-v1.md">Full filter guide</a> <a href="https://github.com/jdlee77/copilot-agent-templates/blob/main/setup-guide-v2.md">Full setup guide</a> <a href="https://github.com/jdlee77/copilot-agent-templates">Project page</a></p>
+  <p>Some of these agents have not been fully tested, and buttons in Copilot may look a little different. Found a bug? <a href="https://github.com/jdlee77/copilot-agent-templates/issues/new?template=bug-report.yml">Report it</a>. Reports are public, so leave out names and email text.</p>
+  <button type="button" class="btn quiet" id="reset" hidden>Clear all ticks</button>
+  <p class="credit">By <a href="https://jdlee77.github.io">Jon Lee</a>, under the <a href="https://github.com/jdlee77/copilot-agent-templates/blob/main/LICENSE">MIT License</a>. Not affiliated with Microsoft.</p>
+</footer>
+<script src="checklist.js"></script>
+</body>
+</html>

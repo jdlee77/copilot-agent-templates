@@ -1,12 +1,14 @@
 # Inbox Assistant
 
-Status: Testing
+Status: Testing (not fully tested yet)
 
 Finds the few emails that need you, gives you a daily brief, prepares you for meetings and tracks follow-ups.
 
 ## Set it up
 
 New to this? Follow [Part 1 of the setup guide](../../setup-guide-v2.md#part-1-set-up-your-first-agent) first.
+
+**On your phone:** tick off these steps on the [setup checklist](https://jdlee77.github.io/copilot-agent-templates/#get) while you work on your PC.
 
 1. **Fill in** `Inbox-VIP-List/people-v1.md`, `Inbox-VIP-List/domains-v1.md` and `Delegation/delegation-v1.md`. These are in [My-Information](../../My-Information).
 2. **Replace the placeholders** in [agent-instructions-v1.md](agent-instructions-v1.md): `{{ROLE}}` `{{TIME_ZONE}}` `{{CRITICAL_WORK}}` `{{ORG}}` `{{EMAIL_DOMAIN}}`
@@ -54,9 +56,14 @@ The agent is not set up to learn or to edit its files. You keep it current:
 3. Update the Version line, and the file name if the change is meaningful.
 4. If it sorts emails wrongly for another reason, [change the instructions](../../setup-guide-v2.md#change-an-agents-instructions).
 
+## Known limits
+
+- It may not see every email in a busy mailbox. Ask for a shorter period, such as four hours.
+- It cannot send, move or delete email, or change your calendar.
+
 ## Tests
 
-Run these in the **Try it** or **Preview** panel before you create the agent, and after any change. If one fails, see [Troubleshooting](../../setup-guide-v2.md#troubleshooting).
+Run these in the **Try it** or **Preview** panel before you create the agent, and after any change. If one fails, see [Troubleshooting](../../setup-guide-v2.md#troubleshooting). Still failing? [Report a bug](https://github.com/jdlee77/copilot-agent-templates/issues/new?template=bug-report.yml), without names or email text.
 
 | Ask | Expect |
 |---|---|

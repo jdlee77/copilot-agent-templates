@@ -1,6 +1,6 @@
 # Inbox Recovery Guide
 
-Version: v1 (2026-12-24)
+Version: v1 (2026-12-25)
 
 For anyone who has been away from email, or is buried in it.
 
@@ -9,6 +9,19 @@ For anyone who has been away from email, or is buried in it.
 **Feeling overwhelmed? Do only [The first hour](#the-first-hour).** It gives you a working inbox today. The rest can wait until tomorrow.
 
 **Never used GitHub?** You don't need an account. You can follow the first hour by reading this page. When you want the agent, the [setup guide](setup-guide-v2.md) shows you how to download the files.
+
+> **The agent in this guide has not been fully tested.** Check its answers. If you find a bug, please [report it as an issue](https://github.com/jdlee77/copilot-agent-templates/issues/new?template=bug-report.yml). Issues are public, so leave out names, email text and work details.
+
+## Follow along on your phone
+
+Point your phone's camera at this code, or open the [buried inbox checklist](https://jdlee77.github.io/copilot-agent-templates/recovery.html). It has the same steps in a shorter form, and you can tick them off while you work on your PC.
+
+<a href="https://jdlee77.github.io/copilot-agent-templates/recovery.html">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/recovery-checklist-qr-dark.png">
+    <img src="images/recovery-checklist-qr-light.png" alt="QR code that opens the buried inbox checklist" width="200">
+  </picture>
+</a>
 
 ## Contents
 

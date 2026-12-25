@@ -1,6 +1,6 @@
 # Planner Assistant
 
-Status: Draft
+Status: Draft (not fully tested yet)
 
 Helps you decide what to work on, and finds tasks in trouble, using plans exported to Excel.
 
@@ -9,6 +9,8 @@ This agent cannot see live Planner tasks, because Planner is not among the sourc
 ## Set it up
 
 New to this? Follow [Part 1 of the setup guide](../../setup-guide-v2.md#part-1-set-up-your-first-agent) first.
+
+**On your phone:** tick off these steps on the [setup checklist](https://jdlee77.github.io/copilot-agent-templates/#planner) while you work on your PC.
 
 1. **Fill in** `Plans/plans-v1.md`, and the same delegation file as Inbox Assistant. These are in [My-Information](../../My-Information).
 2. **Replace the placeholders** in [agent-instructions-v1.md](agent-instructions-v1.md): `{{ROLE}}` `{{TIME_ZONE}}` `{{CRITICAL_WORK}}`
@@ -65,11 +67,21 @@ Do this before each review, such as every Monday.
 
 If the agent still shows the old date after a few minutes, attach the folder again. For a small plan, you can paste the tasks into the chat instead.
 
-Each export covers one plan. Tasks in plans you have not exported, private tasks and To Do tasks will not appear.
+Each export covers one plan.
+
+## Keeping it current
+
+Export each plan again before you review it. Update `plans-v1.md` when a plan starts, ends or changes purpose.
+
+## Known limits
+
+- It sees only what is in your latest export, not live tasks.
+- Private tasks, To Do tasks and plans you have not exported will not appear.
+- It cannot change anything in Planner.
 
 ## Tests
 
-Run these in the **Try it** or **Preview** panel before you create the agent, and after any change. If one fails, see [Troubleshooting](../../setup-guide-v2.md#troubleshooting).
+Run these in the **Try it** or **Preview** panel before you create the agent, and after any change. If one fails, see [Troubleshooting](../../setup-guide-v2.md#troubleshooting). Still failing? [Report a bug](https://github.com/jdlee77/copilot-agent-templates/issues/new?template=bug-report.yml), without names or email text.
 
 | Ask | Expect |
 |---|---|
