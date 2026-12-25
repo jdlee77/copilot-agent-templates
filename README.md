@@ -60,7 +60,8 @@ copilot-agent-templates/
 ├── My-Information/              Files you fill in, on your own PC
 ├── Agents/                      Text you copy into Copilot, one folder per agent
 ├── Agent-Template/              A blank starting point for a new agent
-└── CONTRIBUTING.md              For people who change this project
+├── CONTRIBUTING.md              For people who change this project
+└── LICENSE                      Permission to use and share these files
 ```
 
 ## Help improve it
@@ -68,3 +69,7 @@ copilot-agent-templates/
 If a step is confusing or does not match your screen, tell the person who sent you this link. If you have a GitHub account, you can also select **Issues** at the top of the page and write to us there. **Issues are public,** so leave out names, email text and pictures of your mailbox.
 
 To change the files or add an agent, see [the notes for contributors](CONTRIBUTING.md).
+
+## License
+
+Created by [Jon Lee](https://jdlee77.github.io). You are free to use, change and share these files, including at work, under the [MIT License](LICENSE). If you share a copy, keep the license with it. The files come with no warranty.
