@@ -2,6 +2,18 @@
 
 Status: Draft
 
+Finds answers in your notes, writes a brief on any topic you have written about, and cleans up rough notes.
+
+## Set it up
+
+New to this? Follow [Part 1 of the setup guide](../../setup-guide-v2.md#part-1-set-up-your-first-agent) first.
+
+1. **Fill in** the same delegation file as Inbox Assistant. `Note-Formats/note-formats-v1.md` works as it is. These are in [My-Information](../../My-Information).
+2. **Replace the placeholders** in [agent-instructions-v1.md](agent-instructions-v1.md): `{{ROLE}}` `{{TIME_ZONE}}`
+3. **Build the agent** with the settings and knowledge below.
+4. **Run the [tests](#tests)**, then select **Create**.
+5. **Try it:** use the starter prompt **Find it in my notes**.
+
 ## Copilot settings
 
 **Name**
@@ -16,9 +28,11 @@ OneNote Assistant
 Finds answers in my OneNote notebooks and Markdown notes, and shows where each one came from. Pulls together everything I have written on a topic, cleans up rough notes, and finds unfinished tasks, old information and conflicts. Reads my notes only and does not change them.
 ```
 
-**Instructions:** follow the [setup guide](../../setup-guide-v1.md) to replace the placeholders in [agent-instructions-v1.md](agent-instructions-v1.md), then paste in all of it.
+**Instructions:** paste in all of your edited [agent-instructions-v1.md](agent-instructions-v1.md).
 
-**Starter prompts:** add the eight prompts in [starter-prompts-v1.md](starter-prompts-v1.md).
+**Starter prompts:** add the 8 prompts in [starter-prompts-v1.md](starter-prompts-v1.md).
+
+**Only use specified sources:** on. **Search all websites:** off.
 
 ## Knowledge
 
@@ -46,7 +60,7 @@ Meeting Assistant handles one meeting at a time, using the calendar, transcripts
 
 ## Tests
 
-Run these in Preview after any change.
+Run these in the **Try it** or **Preview** panel before you create the agent, and after any change. If one fails, see [Troubleshooting](../../setup-guide-v2.md#troubleshooting).
 
 | Ask | Expect |
 |---|---|

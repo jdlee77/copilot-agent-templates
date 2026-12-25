@@ -2,7 +2,20 @@
 
 Status: Draft
 
+Helps you decide what to work on, and finds tasks in trouble, using plans exported to Excel.
+
 This agent cannot see live Planner tasks, because Planner is not among the sources Microsoft lists for these agents. It works from plans you export to Excel. Microsoft's own Planner Agent can see live tasks. If it becomes available to you, consider it first.
+
+## Set it up
+
+New to this? Follow [Part 1 of the setup guide](../../setup-guide-v2.md#part-1-set-up-your-first-agent) first.
+
+1. **Fill in** `Plans/plans-v1.md`, and the same delegation file as Inbox Assistant. These are in [My-Information](../../My-Information).
+2. **Replace the placeholders** in [agent-instructions-v1.md](agent-instructions-v1.md): `{{ROLE}}` `{{TIME_ZONE}}` `{{CRITICAL_WORK}}`
+3. **[Export your plans](#export-a-plan)** to a OneDrive folder named `Planner-Exports`.
+4. **Build the agent** with the settings and knowledge below.
+5. **Run the [tests](#tests)**, then select **Create**.
+6. **Try it:** use the starter prompt **What should I work on**.
 
 ## Copilot settings
 
@@ -18,9 +31,11 @@ Planner Assistant
 Helps me choose what to work on, using Planner plans exported to Excel. Ranks tasks by what breaks if they are not done, finds overdue, unowned and stuck tasks, and suggests what to delegate. Also writes new tasks for me to enter and drafts status updates. Does not see or change live Planner data.
 ```
 
-**Instructions:** follow the [setup guide](../../setup-guide-v1.md) to replace the placeholders in [agent-instructions-v1.md](agent-instructions-v1.md), then paste in all of it.
+**Instructions:** paste in all of your edited [agent-instructions-v1.md](agent-instructions-v1.md).
 
-**Starter prompts:** add the eight prompts in [starter-prompts-v1.md](starter-prompts-v1.md).
+**Starter prompts:** add the 8 prompts in [starter-prompts-v1.md](starter-prompts-v1.md).
+
+**Only use specified sources:** on. **Search all websites:** off.
 
 **Create documents, charts, and code:** turn this on if you have it. It may help the agent count and compare rows.
 
@@ -36,7 +51,7 @@ Helps me choose what to work on, using Planner plans exported to Excel. Ranks ta
 
 - Fill in the file in the `Plans` folder in [My-Information](../../My-Information), then attach the folder from your OneDrive.
 - Attach the same `Delegation` folder the other agents use. Do not make a copy.
-- Do not store exports in this repository. They contain real work details.
+- Never upload exports to GitHub. They contain real work details.
 
 ## Export a plan
 
@@ -54,7 +69,7 @@ Each export covers one plan. Tasks in plans you have not exported, private tasks
 
 ## Tests
 
-Run these in Preview after any change.
+Run these in the **Try it** or **Preview** panel before you create the agent, and after any change. If one fails, see [Troubleshooting](../../setup-guide-v2.md#troubleshooting).
 
 | Ask | Expect |
 |---|---|

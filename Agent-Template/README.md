@@ -2,6 +2,18 @@
 
 Status: Draft / Testing / In use / Retired
 
+[What it does for the person using it, in one sentence.]
+
+## Set it up
+
+New to this? Follow [Part 1 of the setup guide](../../setup-guide-v2.md#part-1-set-up-your-first-agent) first.
+
+1. **Fill in** [files]. These are in [My-Information](../../My-Information).
+2. **Replace the placeholders** in [agent-instructions-v1.md](agent-instructions-v1.md): [placeholders]
+3. **Build the agent** with the settings and knowledge below.
+4. **Run the [tests](#tests)**, then select **Create**.
+5. **Try it:** use the starter prompt **[name]**.
+
 ## Copilot settings
 
 **Name**
@@ -16,7 +28,7 @@ Status: Draft / Testing / In use / Retired
 [What it does and when to use it, in one to three sentences.]
 ```
 
-**Instructions:** paste in all of [agent-instructions-v1.md](agent-instructions-v1.md).
+**Instructions:** paste in all of your edited [agent-instructions-v1.md](agent-instructions-v1.md).
 
 **Starter prompts**
 
@@ -34,7 +46,7 @@ Status: Draft / Testing / In use / Retired
 
 ## Tests
 
-Run these in Preview after any change.
+Run these in the **Try it** or **Preview** panel before you create the agent, and after any change.
 
 | Ask | Expect |
 |---|---|

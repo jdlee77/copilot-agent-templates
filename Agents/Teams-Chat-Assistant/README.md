@@ -2,6 +2,18 @@
 
 Status: Draft
 
+Finds the Teams conversations that need you, catches you up on long ones and tracks what you promised.
+
+## Set it up
+
+New to this? Follow [Part 1 of the setup guide](../../setup-guide-v2.md#part-1-set-up-your-first-agent) first.
+
+1. **Fill in** the same VIP and delegation files as Inbox Assistant. There is nothing new to add. These are in [My-Information](../../My-Information).
+2. **Replace the placeholders** in [agent-instructions-v1.md](agent-instructions-v1.md): `{{ROLE}}` `{{TIME_ZONE}}` `{{CRITICAL_WORK}}`
+3. **Build the agent** with the settings and knowledge below.
+4. **Run the [tests](#tests)**, then select **Create**.
+5. **Try it:** use the starter prompt **Triage my chats**.
+
 ## Copilot settings
 
 **Name**
@@ -16,9 +28,11 @@ Teams Chat Assistant
 Triages my Teams chats to find the few conversations that truly need me. Sorts them into Check First, Must Do, Delegate, This Week and FYI using my VIP list and triage rules. Also catches me up on long conversations, tracks commitments and drafts replies for my review.
 ```
 
-**Instructions:** follow the [setup guide](../../setup-guide-v1.md) to replace the placeholders in [agent-instructions-v1.md](agent-instructions-v1.md), then paste in all of it.
+**Instructions:** paste in all of your edited [agent-instructions-v1.md](agent-instructions-v1.md).
 
-**Starter prompts:** add the eight prompts in [starter-prompts-v1.md](starter-prompts-v1.md).
+**Starter prompts:** add the 8 prompts in [starter-prompts-v1.md](starter-prompts-v1.md).
+
+**Only use specified sources:** on. **Search all websites:** off.
 
 ## Knowledge
 
@@ -42,7 +56,7 @@ The agent is not set up to learn or to edit its files. Use the "Suggest list upd
 
 ## Tests
 
-Run these in Preview after any change.
+Run these in the **Try it** or **Preview** panel before you create the agent, and after any change. If one fails, see [Troubleshooting](../../setup-guide-v2.md#troubleshooting).
 
 | Ask | Expect |
 |---|---|

@@ -1,66 +1,70 @@
 # Copilot Agent Templates
 
-Instructions and knowledge templates for six Microsoft 365 Copilot agents. They read, sort and draft. They do not send or change anything.
+Six ready-made assistants for Microsoft 365 Copilot that help you keep up with email, chats, meetings, notes and tasks. Copy the text, add your own details, and use them at work. No coding needed.
 
-These are starting points. Test each one with its README tests before relying on it.
+**They read, sort and draft. They do not send, move or delete anything.** You make the decisions.
 
-**Start here:** follow the [setup guide](setup-guide-v1.md) to add your own information and create the agents.
+## What you get
 
-**Buried in email?** Follow the [inbox recovery guide](inbox-recovery-guide-v1.md).
+Ask Inbox Assistant to triage your inbox, and it sorts your email like this. (This is a made-up example.)
 
-## Agents
+> **MUST DO**
+> - **Morgan Rivers, "Budget sign-off":** needs your approval by Thursday, January 14, 2027. *Why: VIP rule, Direct.*
+>
+> **DELEGATE**
+> - **Course registration question:** Training coordinator can answer.
+>
+> **THIS WEEK**
+> - **Draft agenda for review:** no deadline stated.
+>
+> **FYI / ARCHIVE**
+> - 14 newsletters, 6 meeting notices
 
-| Agent | What it does | Instructions | Status |
-|---|---|---|---|
-| [Inbox Assistant](Agents/Inbox-Assistant/README.md) | Triages email, prepares for meetings, tracks follow-ups and drafts replies | v1 | Testing |
-| [Inbox Recovery Assistant](Agents/Inbox-Recovery-Assistant/README.md) | Finds what still matters in a large email backlog, then helps clear the rest in checked batches | v1 | Draft |
-| [Teams Chat Assistant](Agents/Teams-Chat-Assistant/README.md) | Triages Teams chats, catches me up, tracks commitments and drafts replies | v1 | Draft |
-| [Meeting Assistant](Agents/Meeting-Assistant/README.md) | Prepares me for meetings, summarizes them, and drafts agendas and follow-up | v1 | Draft |
-| [OneNote Assistant](Agents/OneNote-Assistant/README.md) | Finds answers across my notes, writes topic briefs, cleans up notes and finds loose ends | v1 | Draft |
-| [Planner Assistant](Agents/Planner-Assistant/README.md) | Ranks tasks, checks plans, writes new tasks and drafts status updates from Planner exports | v1 | Draft |
+## Start here
 
-## Structure
+**Never used GitHub? That's fine.** This is only a website that holds the files. You don't need an account, and there is nothing to install.
+
+1. **Check that you have a Microsoft 365 Copilot license.** Agents need it to read your email and Teams messages. Ask IT if you are not sure.
+2. **Open the [setup guide](setup-guide-v2.md) and follow it from the top.** It shows you how to download the files, what to type and where to click, until your first agent works.
+
+You can ignore everything else on this page, including the buttons and menus at the top.
+
+**Buried in email after time away?** Read [the first hour](inbox-recovery-guide-v1.md#the-first-hour) of the inbox recovery guide. You can start it today, before you set up any agent.
+
+## Choose an agent
+
+Start with Inbox Assistant. The others reuse most of its setup.
+
+| Agent | Use it to | Status |
+|---|---|---|
+| [Inbox Assistant](Agents/Inbox-Assistant/README.md) | Find the few emails that need you, get a daily brief and track follow-ups | Testing |
+| [Inbox Recovery Assistant](Agents/Inbox-Recovery-Assistant/README.md) | Work through a large backlog without missing what still matters | Draft |
+| [Teams Chat Assistant](Agents/Teams-Chat-Assistant/README.md) | Find requests in Teams chats and catch up on long conversations | Draft |
+| [Meeting Assistant](Agents/Meeting-Assistant/README.md) | Prepare for meetings, summarize them and draft follow-up | Draft |
+| [OneNote Assistant](Agents/OneNote-Assistant/README.md) | Find answers in your notes and clean up rough ones | Draft |
+| [Planner Assistant](Agents/Planner-Assistant/README.md) | Decide what to work on, using plans exported to Excel | Draft |
+
+**Draft** means written but not yet tested in Copilot. **Testing** means someone is trying it now. Run each agent's tests before you rely on it.
+
+## Keep your information private
+
+This project is public. **Fill in the copy on your PC, and never upload it to this website.** It will contain real names and work details. Check that your organization allows Copilot to be used this way.
+
+## What is in the folders
 
 ```text
 copilot-agent-templates/
-├── README.md
-├── setup-guide-v1.md          Start here to set up your own copy
-├── inbox-recovery-guide-v1.md How to work through a large email backlog
-├── My-Information/            Everything you fill in
-│   ├── my-details-v1.md       Worksheet for your role, organization and priorities
-│   ├── Inbox-VIP-List/        People and domains you can't miss
-│   ├── Delegation/            Who handles what
-│   ├── Recurring-Meetings/    Meetings you prepare for
-│   ├── Plans/                 Planner plans you want help with
-│   ├── Note-Formats/          Page layouts for notes
-│   └── Recovery-Log/          Your progress through an email backlog
-├── Agents/                    One folder for each agent
-│   └── Inbox-Assistant/
-│       ├── README.md                 Settings and tests
-│       ├── agent-instructions-v1.md  Paste into the Instructions box
-│       ├── starter-prompts-v1.md     Suggested prompts to add in Copilot
-│       └── CONTEXT-v1.md             Definitions of terms (optional)
-└── Agent-Template/            Copy this to start a new agent
+├── README.md                    You are here
+├── setup-guide-v2.md            How to set up an agent, step by step
+├── inbox-recovery-guide-v1.md   How to work through a large email backlog
+├── My-Information/              Files you fill in, on your own PC
+├── Agents/                      Text you copy into Copilot, one folder per agent
+├── Agent-Template/              A blank starting point for a new agent
+└── CONTRIBUTING.md              For people who change this project
 ```
 
-## Add an agent
+## Help improve it
 
-1. Copy `Agent-Template` into `Agents` and rename it, such as `Agents/Meeting-Assistant`.
-2. Fill in its `README.md` and `agent-instructions-v1.md`.
-3. Move `Knowledge/example-v1.md` to its own folder in `My-Information` and adapt it, or delete it if the agent needs no file.
-4. Add a row to the Agents table above.
+If a step is confusing or does not match your screen, tell the person who sent you this link. If you have a GitHub account, you can also select **Issues** at the top of the page and write to us there. **Issues are public,** so leave out names, email text and pictures of your mailbox.
 
-## Shared files
-
-All agents read the same delegation file in OneDrive. Inbox, Inbox Recovery, Teams Chat and Meeting Assistants also read the same VIP files. Each file is kept once, in `My-Information`. If you change the format of those files, check every agent.
-
-## Versions
-
-- File names carry a whole version number, such as `people-v1.md`, matching the Version line inside.
-- For a meaningful change, rename the file to the next number and update the Version line and date. Do not keep the old file here: Git history has it.
-- For a small edit, change only the date.
-- When instructions change, paste them into Copilot again. The two do not sync.
-
-## Keep real data out
-
-Store only blank templates, sample entries and placeholders here. Keep your filled-in copy in your work OneDrive.
+To change the files or add an agent, see [the notes for contributors](CONTRIBUTING.md).

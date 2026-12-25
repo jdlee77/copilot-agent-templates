@@ -2,6 +2,18 @@
 
 Status: Draft
 
+Prepares you for meetings, summarizes them, and drafts agendas and follow-up. For a quick look at today's meetings, use Inbox Assistant.
+
+## Set it up
+
+New to this? Follow [Part 1 of the setup guide](../../setup-guide-v2.md#part-1-set-up-your-first-agent) first.
+
+1. **Fill in** `Recurring-Meetings/recurring-meetings-v1.md`, and the same VIP and delegation files as Inbox Assistant. These are in [My-Information](../../My-Information).
+2. **Replace the placeholders** in [agent-instructions-v1.md](agent-instructions-v1.md): `{{ROLE}}` `{{TIME_ZONE}}`
+3. **Build the agent** with the settings and knowledge below.
+4. **Run the [tests](#tests)**, then select **Create**.
+5. **Try it:** use the starter prompt **Prep my next meeting**.
+
 ## Copilot settings
 
 **Name**
@@ -16,9 +28,11 @@ Meeting Assistant
 Prepares me for meetings and turns them into clear follow-up. Gives me background, open items and questions beforehand, then summarizes decisions and action items from transcripts and notes. Also drafts agendas and follow-up messages, and reviews my calendar for conflicts. All drafts are for my review and are not official minutes.
 ```
 
-**Instructions:** follow the [setup guide](../../setup-guide-v1.md) to replace the placeholders in [agent-instructions-v1.md](agent-instructions-v1.md), then paste in all of it.
+**Instructions:** paste in all of your edited [agent-instructions-v1.md](agent-instructions-v1.md).
 
-**Starter prompts:** add the nine prompts in [starter-prompts-v1.md](starter-prompts-v1.md).
+**Starter prompts:** add the 9 prompts in [starter-prompts-v1.md](starter-prompts-v1.md).
+
+**Only use specified sources:** on. **Search all websites:** off.
 
 ## Knowledge
 
@@ -56,7 +70,7 @@ The agent is not set up to learn or to edit its files. Use the "Suggest list upd
 
 ## Tests
 
-Run these in Preview after any change.
+Run these in the **Try it** or **Preview** panel before you create the agent, and after any change. If one fails, see [Troubleshooting](../../setup-guide-v2.md#troubleshooting).
 
 | Ask | Expect |
 |---|---|

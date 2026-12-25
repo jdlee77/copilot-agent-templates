@@ -8,6 +8,8 @@ For anyone who has been away from email, or is buried in it.
 
 **Feeling overwhelmed? Do only [The first hour](#the-first-hour).** It gives you a working inbox today. The rest can wait until tomorrow.
 
+**Never used GitHub?** You don't need an account. You can follow the first hour by reading this page. When you want the agent, the [setup guide](setup-guide-v2.md) shows you how to download the files.
+
 ## Contents
 
 - [How it works](#how-it-works)
@@ -49,7 +51,7 @@ For anyone who has been away from email, or is buried in it.
 
 Allow about an hour, once. If you can't face this today, do steps 1 to 3 of [The first hour](#the-first-hour) now and come back to this.
 
-1. Follow the [setup guide](setup-guide-v1.md) for **Inbox Assistant**. It handles new email while you work on the backlog.
+1. Follow the [setup guide](setup-guide-v2.md) for **Inbox Assistant**. It handles new email while you work on the backlog.
 2. Add these to your VIP and delegation files: your leadership, your closest partners, and anyone whose email you would worry about missing.
 3. Create **[Inbox Recovery Assistant](Agents/Inbox-Recovery-Assistant/README.md)** and run its tests. You will need two dates:
    - **Backlog start date:** the first day you stopped keeping up. If unsure, choose an earlier date.

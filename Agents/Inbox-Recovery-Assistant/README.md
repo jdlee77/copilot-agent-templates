@@ -6,6 +6,16 @@ For someone who has been away from email, or is buried in it. It finds the email
 
 **To work through a backlog, follow the [recovery guide](../../inbox-recovery-guide-v1.md).** This page covers setting up the agent.
 
+## Set it up
+
+New to this? Follow [Part 1 of the setup guide](../../setup-guide-v2.md#part-1-set-up-your-first-agent) first.
+
+1. **Fill in** the same VIP and delegation files as Inbox Assistant, and the two dates in `Recovery-Log/recovery-log-v1.md`. These are in [My-Information](../../My-Information).
+2. **Replace the placeholders** in [agent-instructions-v1.md](agent-instructions-v1.md): `{{ROLE}}` `{{BACKLOG_START}}` `{{RETURN_DATE}}` `{{TIME_ZONE}}` `{{CRITICAL_WORK}}`
+3. **Build the agent** with the settings and knowledge below.
+4. **Run the [tests](#tests)**, then select **Create**.
+5. **Try it:** use the starter prompt **Test your reach**.
+
 ## Copilot settings
 
 **Name**
@@ -20,14 +30,16 @@ Inbox Recovery Assistant
 Helps me recover from a large email backlog. Searches it for messages that may still matter, such as VIP senders, unanswered questions, deadlines, obligations and escalations. Checks the rest in small batches, lists bulk senders and drafts replies to late messages for my review.
 ```
 
-**Instructions:** follow the [setup guide](../../setup-guide-v1.md) to replace the placeholders in [agent-instructions-v1.md](agent-instructions-v1.md), then paste in all of it. This agent has two placeholders of its own:
+**Instructions:** paste in all of your edited [agent-instructions-v1.md](agent-instructions-v1.md). This agent has two placeholders of its own:
 
 | Placeholder | Replace with | Example |
 |---|---|---|
 | `{{BACKLOG_START}}` | The first day you stopped keeping up. Choose an early date if unsure. | September 8, 2026 |
 | `{{RETURN_DATE}}` | The day you start handling new email again | January 4, 2027 |
 
-**Starter prompts:** add the eight prompts in [starter-prompts-v1.md](starter-prompts-v1.md).
+**Starter prompts:** add the 8 prompts in [starter-prompts-v1.md](starter-prompts-v1.md).
+
+**Only use specified sources:** on. **Search all websites:** off.
 
 ## Knowledge
 
@@ -50,7 +62,7 @@ Do not attach the `Recovery-Log` folder. The log is for you.
 
 ## Tests
 
-Run these in Preview after any change.
+Run these in the **Try it** or **Preview** panel before you create the agent, and after any change. If one fails, see [Troubleshooting](../../setup-guide-v2.md#troubleshooting).
 
 | Ask | Expect |
 |---|---|
