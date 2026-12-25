@@ -4,6 +4,17 @@ Six ready-made assistants for Microsoft 365 Copilot that help you keep up with e
 
 **They read, sort and draft. They do not send, move or delete anything.** You make the decisions.
 
+## Start here
+
+**Never used GitHub? That's fine.** This is only a website that holds the files. You don't need an account, and there is nothing to install.
+
+1. **Check that you have a Microsoft 365 Copilot license.** Agents need it to read your email and Teams messages. Ask IT if you are not sure.
+2. **Open the [setup guide](setup-guide-v2.md) and follow it from the top.** It shows you how to download the files, what to type and where to click, until your first agent works.
+
+You can ignore everything else on this page, including the buttons and menus at the top.
+
+**Buried in email after time away?** Read [the first hour](inbox-recovery-guide-v1.md#the-first-hour) of the inbox recovery guide. You can start it today, before you set up any agent.
+
 ## What you get
 
 Ask Inbox Assistant to triage your inbox, and it sorts your email like this. (This is a made-up example.)
@@ -19,17 +30,6 @@ Ask Inbox Assistant to triage your inbox, and it sorts your email like this. (Th
 >
 > **FYI / ARCHIVE**
 > - 14 newsletters, 6 meeting notices
-
-## Start here
-
-**Never used GitHub? That's fine.** This is only a website that holds the files. You don't need an account, and there is nothing to install.
-
-1. **Check that you have a Microsoft 365 Copilot license.** Agents need it to read your email and Teams messages. Ask IT if you are not sure.
-2. **Open the [setup guide](setup-guide-v2.md) and follow it from the top.** It shows you how to download the files, what to type and where to click, until your first agent works.
-
-You can ignore everything else on this page, including the buttons and menus at the top.
-
-**Buried in email after time away?** Read [the first hour](inbox-recovery-guide-v1.md#the-first-hour) of the inbox recovery guide. You can start it today, before you set up any agent.
 
 ## Choose an agent
 
