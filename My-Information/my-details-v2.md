@@ -1,6 +1,6 @@
 # My Details
 
-Version: v2 (2026-12-24)
+Version: v2 (2026-12-25)
 
 A worksheet for you. Type after each "My answer:" and save.
 
@@ -61,6 +61,7 @@ Write the date each one passed its tests.
 
 - Inbox Assistant:
 - Inbox Recovery Assistant:
+- Inbox Filter Assistant:
 - Teams Chat Assistant:
 - Meeting Assistant:
 - OneNote Assistant:

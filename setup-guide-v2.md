@@ -260,6 +260,7 @@ Add one at a time, once the last one passes its tests. **You do not need to repe
 | Agent | Add it if you |
 |---|---|
 | [Inbox Recovery Assistant](Agents/Inbox-Recovery-Assistant/README.md) | Have a large backlog. Use it with the [recovery guide](inbox-recovery-guide-v1.md). |
+| [Inbox Filter Assistant](Agents/Inbox-Filter-Assistant/README.md) | Get too many newsletters and notices. Use it with the [filter guide](inbox-filter-guide-v1.md). |
 | [Teams Chat Assistant](Agents/Teams-Chat-Assistant/README.md) | Lose track of requests in Teams |
 | [Meeting Assistant](Agents/Meeting-Assistant/README.md) | Need preparation, summaries and follow-up for meetings |
 | [OneNote Assistant](Agents/OneNote-Assistant/README.md) | Have years of notes and can't find things in them |
@@ -277,6 +278,7 @@ For each one:
 | Agent | File in `My-Information` | What to add | Start with |
 |---|---|---|---|
 | Inbox Recovery Assistant | `Recovery-Log/recovery-log-v1.md` | Your two dates. Do not attach this file. | 2 dates |
+| Inbox Filter Assistant | `Inbox-Filter/interests-v1.md` | Work topics, each with a weight | 6 to 10 topics |
 | Teams Chat Assistant | None | | |
 | Meeting Assistant | `Recurring-Meetings/recurring-meetings-v1.md` | Meetings you prepare for or follow up on | 5 meetings |
 | OneNote Assistant | `Note-Formats/note-formats-v1.md` | Nothing. The layouts work as they are. | |
@@ -288,6 +290,7 @@ For each one:
 |---|---|
 | Inbox Assistant | `{{ROLE}}` `{{ORG}}` `{{EMAIL_DOMAIN}}` `{{CRITICAL_WORK}}` `{{TIME_ZONE}}` |
 | Inbox Recovery Assistant | `{{ROLE}}` `{{CRITICAL_WORK}}` `{{TIME_ZONE}}` `{{BACKLOG_START}}` `{{RETURN_DATE}}` |
+| Inbox Filter Assistant | `{{ROLE}}` `{{CRITICAL_WORK}}` `{{TIME_ZONE}}` |
 | Teams Chat Assistant | `{{ROLE}}` `{{CRITICAL_WORK}}` `{{TIME_ZONE}}` |
 | Meeting Assistant | `{{ROLE}}` `{{TIME_ZONE}}` |
 | OneNote Assistant | `{{ROLE}}` `{{TIME_ZONE}}` |
@@ -299,6 +302,7 @@ For each one:
 |---|---|---|
 | Inbox Assistant | `Inbox-VIP-List`, `Delegation` | My emails, My Teams chats and meetings |
 | Inbox Recovery Assistant | `Inbox-VIP-List`, `Delegation` | My emails, My Teams chats and meetings |
+| Inbox Filter Assistant | `Inbox-Filter`, `Inbox-VIP-List` | My emails |
 | Teams Chat Assistant | `Inbox-VIP-List`, `Delegation` | My Teams chats and meetings |
 | Meeting Assistant | `Recurring-Meetings`, `Inbox-VIP-List`, `Delegation` | My emails, My Teams chats and meetings, a OneNote notebook |
 | OneNote Assistant | `Note-Formats`, `Delegation` | OneNote notebooks, folders of your own `.md` notes |
@@ -318,6 +322,8 @@ Agents share these folders, so do not make copies. One change then reaches every
 | Recurring meetings | GOLDEN-FERRY-85 |
 | Note formats | COPPER-LANTERN-19 |
 | Plans | PURPLE-ANCHOR-56 |
+| Interests | AMBER-FALCON-31 |
+| Filtered senders | INDIGO-MAPLE-58 |
 
 # Part 3: Keep it working
 

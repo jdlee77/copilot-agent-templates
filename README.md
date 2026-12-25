@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Turn a buried inbox into a short list of what needs you.</strong><br>
-  Six ready-made Microsoft 365 Copilot assistants for email, chats, meetings, notes and tasks.
+  Seven ready-made Microsoft 365 Copilot assistants for email, chats, meetings, notes and tasks.
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
   &nbsp;•&nbsp;
   <a href="inbox-recovery-guide-v1.md#the-first-hour">Buried in email?</a>
   &nbsp;•&nbsp;
-  <a href="#choose-an-agent">See all six agents</a>
+  <a href="#choose-an-agent">See all seven agents</a>
 </p>
 
 Copy the text, add your own details, and use them at work. No coding needed. **They read, sort and draft. They do not send, move or delete anything.** You make the decisions.
@@ -27,6 +27,8 @@ Copy the text, add your own details, and use them at work. No coding needed. **T
 
 1. **Check that you have a Microsoft 365 Copilot license.** Agents need it to read your email and Teams messages. Ask IT if you are not sure.
 2. **Open the [setup guide](setup-guide-v2.md) and follow it from the top.** It shows you how to download the files, what to type and where to click, until your first agent works.
+
+**Too many newsletters?** The [inbox filter guide](inbox-filter-guide-v1.md) moves them out of your inbox, and gives you a short ranked list of what was useful.
 
 **Prefer a checklist?** Open the [phone checklist](https://jdlee77.github.io/copilot-agent-templates/) on your phone, and tick off each step while you work on your PC.
 
@@ -58,6 +60,7 @@ Start with Inbox Assistant. The others reuse most of its setup.
 |---|---|---|
 | [Inbox Assistant](Agents/Inbox-Assistant/README.md) | Find the few emails that need you, get a daily brief and track follow-ups | Testing |
 | [Inbox Recovery Assistant](Agents/Inbox-Recovery-Assistant/README.md) | Work through a large backlog without missing what still matters | Draft |
+| [Inbox Filter Assistant](Agents/Inbox-Filter-Assistant/README.md) | Keep newsletters and notices out of your inbox, and get a ranked digest of what's useful | Draft |
 | [Teams Chat Assistant](Agents/Teams-Chat-Assistant/README.md) | Find requests in Teams chats and catch up on long conversations | Draft |
 | [Meeting Assistant](Agents/Meeting-Assistant/README.md) | Prepare for meetings, summarize them and draft follow-up | Draft |
 | [OneNote Assistant](Agents/OneNote-Assistant/README.md) | Find answers in your notes and clean up rough ones | Draft |
@@ -76,6 +79,7 @@ copilot-agent-templates/
 ├── README.md                    You are here
 ├── setup-guide-v2.md            How to set up an agent, step by step
 ├── inbox-recovery-guide-v1.md   How to work through a large email backlog
+├── inbox-filter-guide-v1.md     How to filter newsletters and rank what's useful
 ├── My-Information/              Files you fill in, on your own PC
 ├── Agents/                      Text you copy into Copilot, one folder per agent
 ├── Agent-Template/              A blank starting point for a new agent

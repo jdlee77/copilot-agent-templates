@@ -24,7 +24,7 @@ This project is public. Use only blank templates, placeholders and made-up entri
 
 ## Shared files
 
-All agents read the same delegation file. Inbox, Inbox Recovery, Teams Chat and Meeting Assistants also read the same VIP files. Each file is kept once, in `My-Information`. If you change the format of one, check every agent that reads it.
+All agents except Inbox Filter Assistant read the same delegation file. Inbox, Inbox Recovery, Inbox Filter, Teams Chat and Meeting Assistants read the same VIP files. Each file is kept once, in `My-Information`. If you change the format of one, check every agent that reads it.
 
 ## Header picture
 

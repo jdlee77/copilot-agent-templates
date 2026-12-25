@@ -210,6 +210,34 @@
       <li><label><input type="checkbox" id="inbox-recovery-create"><span>Select <b>Create</b></span></label></li>
     </ul>
     </div></details>
+  <details class="agent" id="inbox-filter"><summary><span class="ttl"><h3>Inbox Filter Assistant</h3><span class="where">For too many newsletters and notices</span></span><span class="count" aria-hidden="true"></span></summary>
+    <div class="body"><p>On your PC, open <b>Agents</b> &gt; <b>Inbox-Filter-Assistant</b>, on the project page and in your OneDrive folder. <a href="https://github.com/jdlee77/copilot-agent-templates/blob/main/Agents/Inbox-Filter-Assistant/README.md">See its page</a>, or the <a href="https://github.com/jdlee77/copilot-agent-templates/blob/main/inbox-filter-guide-v1.md">filter guide</a>.</p>
+    <ul class="checks">
+      <li><label><input type="checkbox" id="inbox-filter-topics"><span>Add 6 to 10 work topics to <code>Inbox-Filter/interests-v1.md</code>, each with a weight of 3, 2 or 1</span></label></li>
+      <li><label><input type="checkbox" id="inbox-filter-senders"><span>Delete the samples in <code>Inbox-Filter/filtered-senders-v1.md</code></span></label></li>
+      <li><label><input type="checkbox" id="inbox-filter-skim"><span>In Outlook, make a folder named <code>Skim</code></span></label></li>
+      <li><label><input type="checkbox" id="inbox-filter-ph0"><span>Replace <code>{{ROLE}}</code> in the instructions</span></label></li>
+      <li><label><input type="checkbox" id="inbox-filter-ph1"><span>Replace <code>{{CRITICAL_WORK}}</code> in the instructions</span></label></li>
+      <li><label><input type="checkbox" id="inbox-filter-ph2"><span>Replace <code>{{TIME_ZONE}}</code> in the instructions</span></label></li>
+      <li><label><input type="checkbox" id="inbox-filter-save"><span>Search for <code>{{</code>, find nothing, and save</span></label></li>
+      <li><label><input type="checkbox" id="inbox-filter-new"><span>In Copilot, select <b>New agent</b>, then <b>Skip to configure</b> or <b>Skip</b></span></label></li>
+      <li><label><input type="checkbox" id="inbox-filter-text"><span>Paste in the name, description and instructions</span></label></li>
+      <li class="sub">Under Knowledge, add</li>
+      <li><label><input type="checkbox" id="inbox-filter-src0"><span><b>My emails</b></span></label></li>
+      <li><label><input type="checkbox" id="inbox-filter-src1"><span>The <code>Inbox-Filter</code> folder</span></label></li>
+      <li><label><input type="checkbox" id="inbox-filter-src2"><span>The <code>Inbox-VIP-List</code> folder</span></label></li>
+      <li class="sub">Then finish</li>
+      <li><label><input type="checkbox" id="inbox-filter-set"><span><b>Only use specified sources</b> on, <b>Search all websites</b> off</span></label></li>
+      <li><label><input type="checkbox" id="inbox-filter-prompts"><span>Add the starter prompts</span></label></li>
+      <li><label><input type="checkbox" id="inbox-filter-tests"><span>Run the tests on the agent’s page</span></label></li>
+      <li><label><input type="checkbox" id="inbox-filter-create"><span>Select <b>Create</b></span></label></li>
+      <li class="sub">Set up your first rules</li>
+      <li><label><input type="checkbox" id="inbox-filter-find"><span>Use the starter prompt <b>Find emails to filter</b>, and approve up to 5 senders</span></label></li>
+      <li><label><input type="checkbox" id="inbox-filter-write"><span>Use <b>Write my rules</b>, then create each rule in Outlook<small>Check the address, the folder, and that it says move, not delete.</small></span></label></li>
+      <li><label><input type="checkbox" id="inbox-filter-log"><span>Add each sender to <code>filtered-senders-v1.md</code></span></label></li>
+      <li><label><input type="checkbox" id="inbox-filter-digest"><span>Ask for the <b>Weekly digest</b></span></label></li>
+    </ul>
+    </div></details>
   <details class="agent" id="teams-chat"><summary><span class="ttl"><h3>Teams Chat Assistant</h3><span class="where">For requests that get lost in Teams</span></span><span class="count" aria-hidden="true"></span></summary>
     <div class="body"><p>On your PC, open <b>Agents</b> &gt; <b>Teams-Chat-Assistant</b>, on the project page and in your OneDrive folder. <a href="https://github.com/jdlee77/copilot-agent-templates/blob/main/Agents/Teams-Chat-Assistant/README.md">See its page</a></p>
     <ul class="checks">
