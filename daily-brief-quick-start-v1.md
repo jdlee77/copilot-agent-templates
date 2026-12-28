@@ -35,6 +35,8 @@ Get a short list of what needs you today. No Microsoft 365 Copilot license neede
 
 **Doing this every day?** Save your filled-in prompt in Notepad, in your work OneDrive. Never upload it to this website.
 
+**Want to clear your whole inbox?** Use the [inbox triage prompt](inbox-triage-prompt-v1.md).
+
 **Want more detail, or stuck?** See the [full guide](daily-brief-guide-v1.md). It has a longer prompt that also suggests who can help and drafts replies, a practice inbox, and fixes for common problems.
 
 > **Not fully tested yet.** Found a bug? Please [report it as an issue](https://github.com/jdlee77/copilot-agent-templates/issues/new?template=bug-report.yml). Issues are public, so leave out names, email text and work details.

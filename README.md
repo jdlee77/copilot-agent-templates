@@ -27,7 +27,9 @@ Copy the text, add your own details, and use them at work. No coding needed. **T
 
 **Never used GitHub? That's fine.** This is only a website that holds the files. You don't need an account, and there is nothing to install. You can ignore the buttons and menus at the top.
 
-**First, check that you have a Microsoft 365 Copilot license.** Agents need it to read your email and Teams messages. Ask IT if you are not sure. **No license?** Use the [daily brief quick start](daily-brief-quick-start-v1.md) instead. You paste a prompt into Copilot Chat, with your inbox below it.
+**First, check that you have a Microsoft 365 Copilot license.** Agents need it to read your email and Teams messages. Ask IT if you are not sure.
+
+**No license?** You can still paste a prompt into Copilot Chat, with your inbox below it. Use the [daily brief quick start](daily-brief-quick-start-v1.md) to see what needs you today, or the [inbox triage prompt](inbox-triage-prompt-v1.md) to sort every email.
 
 Then choose what you want to do. Each guide has a matching checklist for your phone, so you can tick off steps while you work on your PC.
 
@@ -85,6 +87,7 @@ copilot-agent-templates/
 ├── inbox-filter-guide-v1.md     How to filter newsletters and rank what's useful
 ├── daily-brief-quick-start-v1.md  A daily brief without a Copilot license, on one page
 ├── daily-brief-guide-v1.md      The full version, with practice and fixes
+├── inbox-triage-prompt-v1.md    Sort every email without a Copilot license
 ├── My-Information/              Files you fill in, on your own PC
 ├── Agents/                      Text you copy into Copilot, one folder per agent
 ├── Agent-Template/              A blank starting point for a new agent
