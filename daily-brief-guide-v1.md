@@ -4,6 +4,8 @@ Version: v1 (2026-12-28)
 
 **No Microsoft 365 Copilot license? This is for you.** You paste one prompt into Copilot Chat, paste your inbox below it, and get a short list of what needs you today. There is no agent to build and nothing to install.
 
+**In a hurry?** Use the one-page [quick start](daily-brief-quick-start-v1.md).
+
 > **This prompt has not been fully tested.** Check its answers against your inbox. If you find a bug, please [report it as an issue](https://github.com/jdlee77/copilot-agent-templates/issues/new?template=bug-report.yml). Issues are public, so leave out names, email text and work details.
 
 ## Contents
