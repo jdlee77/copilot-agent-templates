@@ -44,7 +44,7 @@ The tabs at the top open two more checklists, for [clearing a buried inbox](http
 
 Check that you have:
 
-- [ ] **A Microsoft 365 Copilot license.** Microsoft requires it for agents that read your email and Teams messages. If you are not sure, ask IT: "Do I have a Microsoft 365 Copilot license, and can I create agents?" Without one, use the [daily brief quick start](daily-brief-quick-start-v1.md) or [inbox triage prompt](inbox-triage-prompt-v1.md) instead.
+- [ ] **A Microsoft 365 Copilot license.** Microsoft requires it for agents that read your email and Teams messages. If you are not sure, ask IT: "Do I have a Microsoft 365 Copilot license, and can I create agents?" Without one, [start here instead](No-License/README.md).
 - [ ] **New agent** or **Create agent** in Microsoft 365 Copilot. If neither is there, IT may have turned it off.
 - [ ] **Your work OneDrive**, set up on your PC.
 - [ ] **Permission.** Check that your organization allows Copilot to be used with your work email and files.

@@ -2,6 +2,8 @@
 
 Version: v1 (2026-12-28)
 
+**Using this every day?** It is quicker to [fill in one file and attach it](README.md).
+
 **No Microsoft 365 Copilot license? This is for you.** You paste one prompt into Copilot Chat, paste your inbox below it, and get a short list of what needs you today. There is no agent to build and nothing to install.
 
 **In a hurry?** Use the one-page [quick start](daily-brief-quick-start-v1.md). **Want to sort every email?** Use the [inbox triage prompt](inbox-triage-prompt-v1.md).
@@ -252,7 +254,7 @@ If it gets them right, you may not need to paste. Send your saved prompt, but ch
 
 ## How this differs from Inbox Assistant
 
-| | This prompt | [Inbox Assistant](Agents/Inbox-Assistant/README.md) |
+| | This prompt | [Inbox Assistant](../Agents/Inbox-Assistant/README.md) |
 |---|---|---|
 | License | Not needed | Microsoft 365 Copilot |
 | Finds your email | You paste it | By itself |

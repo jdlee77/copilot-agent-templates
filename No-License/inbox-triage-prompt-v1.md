@@ -2,6 +2,8 @@
 
 Version: v1 (2026-12-28)
 
+**Using this every day?** It is quicker to [fill in one file and attach it](README.md).
+
 **No Microsoft 365 Copilot license? Use this to clear your inbox.** You paste one prompt into Copilot Chat, with your inbox below it. Every email gets a decision, so you know what to answer, hand off, save for later or archive.
 
 > **This prompt has not been fully tested.** Check its answers against your inbox. If you find a bug, please [report it as an issue](https://github.com/jdlee77/copilot-agent-templates/issues/new?template=bug-report.yml). Issues are public, so leave out names, email text and work details.
@@ -168,6 +170,6 @@ Then change **ABOUT ME** back to your own details.
 
 For more help with copying, pasting and the green shield, see the [daily brief guide](daily-brief-guide-v1.md#when-something-goes-wrong). The steps are the same.
 
-**Buried in thousands of emails?** Start with [the first hour](inbox-recovery-guide-v1.md#the-first-hour) of the recovery guide instead.
+**Buried in thousands of emails?** Start with [the first hour](../inbox-recovery-guide-v1.md#the-first-hour) of the recovery guide instead.
 
 **Keep it private.** Your saved prompt has real names in it. Keep it at work, and never upload it to this website.

@@ -2,6 +2,8 @@
 
 Version: v1 (2026-12-28)
 
+**Using this every day?** It is quicker to [fill in one file and attach it](README.md).
+
 Get a short list of what needs you today. No Microsoft 365 Copilot license needed.
 
 1. **Open** [Copilot Chat](https://m365.cloud.microsoft/chat) with your **work** account, and start a new chat. **No green shield at the top? Stop, and don't paste any email.**
