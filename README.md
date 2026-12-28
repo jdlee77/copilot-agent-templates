@@ -29,6 +29,8 @@ Copy the text, add your own details, and use them at work. No coding needed. **T
 
 **First, check that you have a Microsoft 365 Copilot license.** Agents need it to read your email and Teams messages. Ask IT if you are not sure.
 
+**No license?** You can still have Copilot sort your email. [Start here instead](No-License/README.md): fill in one file, attach it to Copilot Chat and paste your inbox.
+
 Then choose what you want to do. Each guide has a matching checklist for your phone, so you can tick off steps while you work on your PC.
 
 | I want to | Read on your PC | Tick off on your phone |
@@ -83,6 +85,7 @@ copilot-agent-templates/
 ├── setup-guide-v2.md            How to set up an agent, step by step
 ├── inbox-recovery-guide-v1.md   How to work through a large email backlog
 ├── inbox-filter-guide-v1.md     How to filter newsletters and rank what's useful
+├── No-License/                  For people without a Copilot license
 ├── My-Information/              Files you fill in, on your own PC
 ├── Agents/                      Text you copy into Copilot, one folder per agent
 ├── Agent-Template/              A blank starting point for a new agent
